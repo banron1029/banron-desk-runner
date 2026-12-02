@@ -284,6 +284,30 @@
      "keyword": "한국기자협회",
      "items": [
       {
+       "title": "한국인터넷기자협회 창립 24주년…언론자유·민주헌정 수호 다짐",
+       "desc": "김경옥 아나운서의 사회로 진행된 이날 행사에는 정일용 뉴스통신진흥회 이사(전 한국기자협회장), 김철관 한국인터넷기자협회 고문을 비롯해 언론계와 정치권, 시민사회 관계자들이 참석했다. 행사는 서울의…",
+       "url": "https://www.onews.tv/news/articleView.html?idxno=293000",
+       "naverUrl": "",
+       "outlet": "onews.tv",
+       "publishedAt": "2026-12-01T22:32:00+09:00"
+      },
+      {
+       "title": "김상욱 울산시장, 한국인터넷기자협회 12·3 민주헌정수호 특별상",
+       "desc": "김상욱 울산시장이 1일 한국프레스센터에서 열린 한국인터넷기자협회 창립 24주년 기념식에서 민주주의 회복에 기여한 공로로 12·3 민주헌정수호 특별상을 수상하고 있다. 울산시 제공",
+       "url": "https://www.ulsanpress.net/news/articleView.html?idxno=588051",
+       "naverUrl": "",
+       "outlet": "ulsanpress.net",
+       "publishedAt": "2026-12-01T21:42:00+09:00"
+      },
+      {
+       "title": "金시장, 12·3 민주헌정수호 특별상",
+       "desc": "김상욱 울산시장이 1일 한국프레스센터에서 열린 한국인터넷기자협회 창립 24주년 기념식에서 민주주의 회복에 기여한 공로로 12·3 민주헌정수호 특별상을 수상하고 있다. 사진제공=울산시",
+       "url": "http://www.ujeil.com/news/articleView.html?idxno=396260",
+       "naverUrl": "",
+       "outlet": "ujeil.com",
+       "publishedAt": "2026-12-01T20:30:00+09:00"
+      },
+      {
        "title": "네이버 \"CP 최소 2개사 보장\"… 통과 '0' 2주 만에 꺼낸 수습안",
        "desc": "한국기자협회는 11월23일 성명을 내고 “언론계 의견을 듣고 심사 과정에 반영할 것”을 촉구했으며, 한국인터넷신문협회는 통과 기준 점수를 낮추고 최소 선발 규모를 보장해 달라는 의견서를 11월25…",
        "url": "http://www.journalist.or.kr/news/article.html?no=62216",
@@ -780,6 +804,19 @@
        "publishedAt": "2026-12-01T14:28:00+09:00"
       }
      ]
+    },
+    {
+     "keyword": "한국광고주협회",
+     "items": [
+      {
+       "title": "이재석의 물음 \"기성언론 유튜브, '매불쇼' '겸공'보다 균형적인가?\"",
+       "desc": "'허위조작보도로 징벌적 손해배상 판결이 확정된 언론사는 정부광고주가 최대 1년간 정부 광고를 주지 않을 수 있다'는 조항 등에 한국신문협회가 반대 의견서를 내고 신문들이 사설을 내는 등 언론계의…",
+       "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338855",
+       "naverUrl": "https://n.news.naver.com/mnews/article/006/0000139058?sid=102",
+       "outlet": "mediatoday.co.kr",
+       "publishedAt": "2026-12-01T23:34:00+09:00"
+      }
+     ]
     }
    ]
   },
@@ -1203,6 +1240,6 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T20:00:45+09:00",
- "count": 137
+ "updatedAt": "2026-12-02T12:10:39+09:00",
+ "count": 141
 }
