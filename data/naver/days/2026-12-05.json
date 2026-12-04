@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-05",
+ "groups": [
+  {
+   "category": "미디어",
+   "keywords": [
+    {
+     "keyword": "OTT 광고",
+     "items": [
+      {
+       "title": "LG헬로·CJ ENM 블랙아웃 피했지만…SO·PP 콘텐츠 사용료 갈등 여전",
+       "desc": "SO는 IPTV와 OTT 등 다른 미디어 서비스와의 경쟁 속에서 가입자 감소와 수익성 악화를 겪고 있고, PP 역시 콘텐츠 제작비와 인건비 부담, 광고 매출 감소에 직면해 있다. 양측 모두 경영…",
+       "url": "https://news.tf.co.kr/read/economy/2396970.htm",
+       "naverUrl": "https://n.news.naver.com/mnews/article/629/0000558673?sid=105",
+       "outlet": "tf.co.kr",
+       "publishedAt": "2026-12-05T00:01:00+09:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "경제·산업",
+   "keywords": [
+    {
+     "keyword": "실적 발표",
+     "items": [
+      {
+       "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+       "desc": "엔비디아는 통상 실적 발표와 함께 분기 보고서를 제출해 왔으나 지난달 17일 실적 발표 당시에는 이를 제출하지 않았다. 이에 네오클라우드, 반도체 관련 종목도 하락세를 보였다. 코어위브와 네비우스…",
+       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448146",
+       "naverUrl": "",
+       "outlet": "einfomax.co.kr",
+       "publishedAt": "2026-12-05T00:00:00+09:00"
+      },
+      {
+       "title": "[증시 프리즘] 오픈AI 매출 목표 20% 미달 파장…흔들린 글로벌 AI 밸류...",
+       "desc": "이어 단기적으로는 현지시간 4일 밤 발표되는 미국 11월 고용지표와 이달 중순 예정된 미국 마이크론 실적 발표 및 연말 메모리 고정거래가격 추이를 확인하며 외국인 수급의 추세적 복귀 여부를 가늠해…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96585",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2026-12-05T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "반도체 업황",
+     "items": [
+      {
+       "title": "SK하이닉스 솔리다임, 59조 규모 美 뉴욕 낸드 공장 건설 계획 철회",
+       "desc": "■ 낸드 업황 둔화·중국 다롄 공장 장비 반입 협상 교착이 발목 복수의 관계자는 스마트폰·PC·데이터센터 등에 쓰이는 낸드플래시 시장의 성장 둔화와 미국산 반도체 제조 장비의 중국 반입을 둘러싼…",
+       "url": "https://www.fnnews.com/news/202612050000317227",
+       "naverUrl": "https://n.news.naver.com/mnews/article/014/0005614620?sid=101",
+       "outlet": "fnnews.com",
+       "publishedAt": "2026-12-05T00:04:00+09:00"
+      },
+      {
+       "title": "\"코스피 12월 7일 반등 시작\"…65년 투자 거장 래리 윌리엄스의 예측",
+       "desc": "국내 증시는 최근 급락 이후 반등세를 보이고 있지만, 미국 연방준비제도(Fed)의 금리 결정과 AI·반도체 업황, 외국인 투자자 수급 등 변수가 남아 있다. 실제로 최근 증권가에서는 연말 증시의…",
+       "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090173",
+       "naverUrl": "",
+       "outlet": "jnilbo.com",
+       "publishedAt": "2026-12-05T00:00:00+09:00"
+      },
+      {
+       "title": "[더페어 돋보기] 단기 반등후 매물 소화 국면 맞은 삼성전자·SK하이닉스...",
+       "desc": "메모리 업황의 바닥 확인이 선행돼야 한다고 지적한다. 그동안 반도체 주가 반등을 이끈 동력이 낙폭 과대에 따른 저가 매수세와 HBM(고대역폭메모리) 중심의 기대감이었다면 이제는 범용 D램과 낸드플…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96587",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2026-12-05T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "유통업계",
+     "items": [
+      {
+       "title": "12/5~ 12/6 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간......",
+       "desc": "[이마트] 이외에 연말 모임과 크리스마스 선물 수요를 잡기 위한 유통업계의 할인 경쟁이 본격화하고 있다. 대형마트는 한우와 딸기 등 신선식품부터 홈파티 먹거리까지 할인 폭을 확대하고, 백화점과 패…",
+       "url": "http://www.newskr.kr/news/articleView.html?idxno=108564",
+       "naverUrl": "",
+       "outlet": "newskr.kr",
+       "publishedAt": "2026-12-05T00:06:00+09:00"
+      },
+      {
+       "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '연말 할인전...",
+       "desc": "유통업계에 따르면 지난 정부에서 사실상 폐지된 '대형마트 공휴일 의무휴무일' 규제가 재추진 될 것으로 전망된다. 전통시장 및 골목상권을 활성화 하겠다는 취지로 2012년 개정된 유통산업발전법에 따…",
+       "url": "https://www.bntnews.co.kr/article/view/bnt202612030304",
+       "naverUrl": "",
+       "outlet": "bntnews.co.kr",
+       "publishedAt": "2026-12-05T00:02:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "플랫폼 규제",
+     "items": [
+      {
+       "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '연말 할인전...",
+       "desc": "정부가 전통시장 보호 명목으로 추진했던 대형마트의 '새벽배송 금지' 규제 완화에 나선다. 대형마트의 영업시간 외 온라인 주문·배송을 제한하는 현행 유통산업발전법(유통법)이 외려 쿠팡 등 플랫폼 대…",
+       "url": "https://www.bntnews.co.kr/article/view/bnt202612030304",
+       "naverUrl": "",
+       "outlet": "bntnews.co.kr",
+       "publishedAt": "2026-12-05T00:02:00+09:00"
+      },
+      {
+       "title": "로보택시 빅4, 국내 상륙 시동거는데…한국은 여전히 실증단계",
+       "desc": "규제와 기존 업계의 반발에 묶여 기술 개발이 더뎠던 탓이다. 글로벌 로보택시(Robotaxi) 시장 선도 기업 중... 유지한 현대차·기아 SDV플랫폼담당 부사장은 “자율주행 차량과 데이터, 기술…",
+       "url": "https://www.joongang.co.kr/article/25484777",
+       "naverUrl": "https://n.news.naver.com/mnews/article/353/0000057473?sid=101",
+       "outlet": "joongang.co.kr",
+       "publishedAt": "2026-12-05T00:02:00+09:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-05T00:07:53+09:00",
+ "count": 10
+}
