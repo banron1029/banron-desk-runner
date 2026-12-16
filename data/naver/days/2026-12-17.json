@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-17",
+ "groups": [
+  {
+   "category": "미디어",
+   "keywords": [
+    {
+     "keyword": "반론보도",
+     "items": [
+      {
+       "title": "“해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI’",
+       "desc": "반면 이제 막 시작한 서비스에 대한 지나친 비판은 국내 AI 산업 발전에 도움이 안 된다는 반론도 있다.... 받았다”고 보도했다. 같은 평가에서 미국 오픈AI와 앤스로픽의 최상위 모델은 64~6…",
+       "url": "https://www.chosun.com/economy/tech_it/2026/12/17/6HYGZVCO5ZB7ZHTPHCUVZV6ICU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015787?sid=105",
+       "outlet": "chosun.com",
+       "publishedAt": "2026-12-17T00:32:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "정정보도",
+     "items": [
+      {
+       "title": "러트닉 \"삼성 지분 요구 보도는 가짜뉴스\"…김정관 장관 메시지 공개",
+       "desc": "없는 보도에 깊은 유감을 표한다\"며 \"우리 대통령실 관계자는 이미 언론에 그 통화에 대한 설명이 '전적으로 사실이 아니며 아무런 사실적 근거가 없다'고 밝혔다\"고 했다. 그러면서 \"나는 우리가 F…",
+       "url": "https://www.newspim.com/news/view/20261217000032",
+       "naverUrl": "",
+       "outlet": "newspim.com",
+       "publishedAt": "2026-12-17T02:08:00+09:00"
+      },
+      {
+       "title": "美러트닉, 삼성 지분요구 보도에 펄쩍…김정관 문자 공개하며 반박",
+       "desc": "러트닉 장관과 한미 관세협상을 주도해왔으며, 러트닉 장관을 만나기 위해 전날 워싱턴DC에 입국했다. 러트닉 장관은 \"FT는 즉시 이 근거없는 기사에 대해 정정보도를 내보내고 한국 정부에 사과해야…",
+       "url": "https://www.newsis.com/view/NISX20261217_0003912275",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014388362?sid=104",
+       "outlet": "newsis.com",
+       "publishedAt": "2026-12-17T01:05:00+09:00"
+      },
+      {
+       "title": "러트닉, 김정관 메시지까지 공개하며 FT 반박 “끔찍한 가짜뉴스”",
+       "desc": "하워드 러트닉 미 상무장관이 미국 정부의 ‘삼성 지분 15% 확보’ 요구 관련 파이낸셜타임스(FT) 보도에 대해 김정관 산업통상부 장관의 메시지까지 공개하며 정정보도를 촉구했다. 러트닉 장관은 1…",
+       "url": "https://www.sedaily.com/article/20127671?ref=naver",
+       "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693632?sid=104",
+       "outlet": "sedaily.com",
+       "publishedAt": "2026-12-17T00:27:00+09:00"
+      },
+      {
+       "title": "김정관, 러트닉 삼전 지분 15% 요구 FT 보도에 “가짜뉴스” 메시지 보내",
+       "desc": "없는 보도에 깊은 유감을 표한다. 우리 대통령실 관계자 역시 해당 통화 내용이 ‘전혀 사실이 아니며 아무런 사실적 근거가 없다’고 언론에 이미 밝혔다. 파이낸셜 타임스 측에 기사 정정을 요구하는…",
+       "url": "https://www.viva100.com/article/20261217500005",
+       "naverUrl": "",
+       "outlet": "viva100.com",
+       "publishedAt": "2026-12-17T00:18:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "방송미디어통신위원회",
+     "items": [
+      {
+       "title": "추덕담 EBS 사장 후보자",
+       "desc": "EBS 이사회는 16일 추덕담 EBS 협력제작부 수석을 차기 사장 후보자로 의결하고, 방송미디어통신위원회에 임명 제청했다고 밝혔다. 추 수석은 1994년 EBS에 입사해 학교교육기획부장, 교육다큐…",
+       "url": "https://www.chosun.com/culture-life/culture_general/2026/12/17/NR43J4JDI5F7DOQXQUSH5U7LXU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015819?sid=103",
+       "outlet": "chosun.com",
+       "publishedAt": "2026-12-17T00:41:00+09:00"
+      },
+      {
+       "title": "추덕담 EBS 수석, 신임 사장 내정…방미통위 의결 남아",
+       "desc": "EBS 이사회는 16일 제403회 이사회를 열고 EBS 사장 임명제청 대상자 선정 및 방송미디어통신위원회 임명제청 안건을 의결했다. 국민 150명 이상으로 구성된 EBS 사장후보국민추천위원회 심사…",
+       "url": "https://www.etnews.com/20261217000001",
+       "naverUrl": "https://n.news.naver.com/mnews/article/030/0003497776?sid=105",
+       "outlet": "etnews.com",
+       "publishedAt": "2026-12-17T00:06:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "한국기자협회",
+     "items": [
+      {
+       "title": "‘흔들리는 수능’ 진단, 시의적절… ‘AI 시대 교육’ 점검으로 확대를",
+       "desc": "한국기자협회의 ‘자살예방 보도준칙 4.0’은 자살 동기를 단순화하거나 추정하지 않도록 권고하고 있다. -비상계엄 2주년을 맞아 정치적·사법적 책임에 관한 보도가 이어지는 가운데, 당시 군·경 간부…",
+       "url": "https://www.chosun.com/special/ombusman/2026/12/17/DUJGLXYT2NBHJCICRBHOTY667E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015815?sid=004",
+       "outlet": "chosun.com",
+       "publishedAt": "2026-12-17T00:40:00+09:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "경제·산업",
+   "keywords": [
+    {
+     "keyword": "실적 발표",
+     "items": [
+      {
+       "title": "오라클, 2분기 매출 38% 증가…AI 성장 신용등급 하락 가능성 여전",
+       "desc": "전날 호실적 발표에 힘입어 9.9% 급등했으나 상승세를 이어가지 못하고 소폭 하락했다. ◇ AI 클라우드 인프라 매출 146% 증가 실적 성장을 이끈 핵심 사업은 클라우드 부문이다. 2분기 전체…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97901",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2026-12-17T01:40:00+09:00"
+      },
+      {
+       "title": "'승리의 여신: 니케' 글로벌 누적 매출 15억 달러 돌파 추산… 한국 오리...",
+       "desc": "다만 해당 수치는 센서타워의 모바일 앱 시장 분석 데이터를 기반으로 한 추정치로, 시프트업이나 레벨 인피니트가 공식적으로 발표한 매출 실적과는 구분된다. 2022년 11월 글로벌 서비스를 시작한…",
+       "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229144",
+       "naverUrl": "",
+       "outlet": "gamechosun.co.kr",
+       "publishedAt": "2026-12-17T01:40:00+09:00"
+      },
+      {
+       "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장...",
+       "desc": "모건스탠리의 조셉 무어 애널리스트는 15일(현지시간) 마이크론의 실적 발표를 앞두고 메모리 반도체 시장에 대한 투자자들의 시각이 크게 달라졌다고 분석했습니다. 3개월 전만 해도 투자자들은 메모리…",
+       "url": "https://www.hankyung.com/article/202612174948i",
+       "naverUrl": "https://n.news.naver.com/mnews/article/015/0005366661?sid=104",
+       "outlet": "hankyung.com",
+       "publishedAt": "2026-12-17T00:46:00+09:00"
+      },
+      {
+       "title": "2028년 D램값 하락 경고음… 삼성-SK ‘장기계약 방파제’ 시험대",
+       "desc": "● 메모리 실적 방파제 LTA, 시험대 올라 반면 삼성전자와 SK하이닉스는 10월 실적발표 당시 공급 부족이 각각 2028년, 2030년까지 이어질 것으로 내다봤다. 양 사는 또 기존 연·분기 단…",
+       "url": "https://www.donga.com/news/Economy/article/all/20261216/135213793/2",
+       "naverUrl": "https://n.news.naver.com/mnews/article/020/0003770334?sid=101",
+       "outlet": "donga.com",
+       "publishedAt": "2026-12-17T00:31:00+09:00"
+      },
+      {
+       "title": "코스피 0.59% 반등 5,039…삼성전기 5.0% 상승·레인보우로보틱스 7.9% 하...",
+       "desc": "이번 주 마이크론 실적 발표를 앞두고 메모리 업황과 AI 투자 지속 여부를 가늠하려는 관망세도 이어질 것으로 보인다. [※ 본 기사는 시장 동향을 전달하기 위한 정보 제공 목적이며, 특정 종목에…",
+       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636855",
+       "naverUrl": "",
+       "outlet": "cbci.co.kr",
+       "publishedAt": "2026-12-17T00:26:00+09:00"
+      },
+      {
+       "title": "뉴욕증시, 기술주 저가 매수세에 혼조 출발… 마이크론 6% 상승",
+       "desc": "전날 뉴욕증시는 오라클이 시장 예상치를 웃도는 실적을 발표하면서 장 초반 상승했으나 오후 들어 하락세로 돌아섰다. AI 투자에 필요한 자금 조달과 투자 대비 수익에 대한 우려가 지속되는 모습이다.…",
+       "url": "https://biz.chosun.com/international/international_economy/2026/12/17/TQPV2UHYCVET3AGI3RAYLB2BZY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+       "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212182?sid=104",
+       "outlet": "biz.chosun.com",
+       "publishedAt": "2026-12-17T00:16:00+09:00"
+      },
+      {
+       "title": "울산 스마트시티 준비 착착…내년부터 일상속으로",
+       "desc": "이날 성과보고회에서는 참여기관과 기업이 서비스별 구축 결과와 운영 실적을 발표했으며, 외부 전문가와 관계기관이 함께 서비스 개선사항 및 향후 운영 방안에 대해 의견을 나눴다. 먼저 모빌리티 분야에…",
+       "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075457",
+       "naverUrl": "",
+       "outlet": "ksilbo.co.kr",
+       "publishedAt": "2026-12-17T00:04:00+09:00"
+      },
+      {
+       "title": "마이크론, 애플과 85억 달러 메모리 계약…미국서 LPDDR5X 생산",
+       "desc": "미국 휴스턴에서 조립한 맥 미니의 첫 출하를 알렸다. 오는 17일에는 마이크론의 회계연도 1분기 실적 발표가 예정돼 있다. 미국 내 생산 확대와 메모리 가격 흐름이 맞물리면서 두 기업의 행보에 시…",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852389",
+       "naverUrl": "",
+       "outlet": "jemin.com",
+       "publishedAt": "2026-12-17T00:04:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "반도체 업황",
+     "items": [
+      {
+       "title": "D램 현물 가격 하락… 메모리 초호황기 정점 오나",
+       "desc": "현물 가격은 통상 메모리 업황의 선행 지표로 통한다는 점에서 ‘메모리 수퍼사이클(초호황기)’이 정점에... 미국의 대중국 첨단 반도체 수출 규제 강화와 자금 조달 부담 등으로 일부 중국 클라우드…",
+       "url": "https://www.chosun.com/economy/tech_it/2026/12/17/IFZ5NL3GXRC6TP3TNB6YG5TNA4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015797?sid=105",
+       "outlet": "chosun.com",
+       "publishedAt": "2026-12-17T00:35:00+09:00"
+      },
+      {
+       "title": "코스피 0.59% 반등 5,039…삼성전기 5.0% 상승·레인보우로보틱스 7.9% 하...",
+       "desc": "대중국 반도체 수출 통제 집행 현황이 다시 도마에 오를 전망이다. 이번 주 마이크론 실적 발표를 앞두고 메모리 업황과 AI 투자 지속 여부를 가늠하려는 관망세도 이어질 것으로 보인다. [※ 본 기…",
+       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636855",
+       "naverUrl": "",
+       "outlet": "cbci.co.kr",
+       "publishedAt": "2026-12-17T00:26:00+09:00"
+      },
+      {
+       "title": "[중국 특징주] 中 메모리 팹리스 '기가디바이스' 창업자…지분 연속 매...",
+       "desc": "이 같은 주주환원 정책은 메모리 반도체 업황 개선과 맞물려 있다. 기가디바이스는 메모리 공급 부족과 제품 가격 상승에 힘입어 노어플래시(NOR Flash), SLC 낸드플래시(NAND Flash)…",
+       "url": "https://www.newspim.com/news/view/20261217000014",
+       "naverUrl": "",
+       "outlet": "newspim.com",
+       "publishedAt": "2026-12-17T00:20:00+09:00"
+      },
+      {
+       "title": "삼성전자 DX임원, 12년 만에 연봉 동결",
+       "desc": "앞서 스마트폰 실적이 둔화한 2014년 말 삼성그룹 전 계열사 임원 2000여명이 이듬해 연봉을 동결했었다. DS 부문 임원들도 반도체 업황 악화로 대규모 적자를 낸 이후인 2024년 연봉을 동결…",
+       "url": "https://www.kmib.co.kr/article/20261216502459",
+       "naverUrl": "https://n.news.naver.com/mnews/article/005/0001891749?sid=101",
+       "outlet": "kmib.co.kr",
+       "publishedAt": "2026-12-17T00:19:00+09:00"
+      },
+      {
+       "title": "[심층분석] SK하이닉스 20조원 규모 자사주 매입 마침표…반도체 수급 ...",
+       "desc": "가장 먼저 주목받는 변수는 글로벌 메모리 반도체 업황의 바로미터로 꼽히는 미국 마이크론의 분기 실적 발표다. 오는 18일 공개되는 마이크론의 실적과 향후 가이던스를 통해 인공지능(AI) 인프라 투…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97895",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2026-12-17T00:02:00+09:00"
+      },
+      {
+       "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대...",
+       "desc": "지난 15일 구독자 304만명을 보유한 유튜브 채널 '삼프로TV'에 출연한 김병연 NH투자증권 이사는 반도체 업황과 2027년 국내 증시 전망을 분석했다. 김 이사는 최근 해외 증권사들이 반도체…",
+       "url": "https://www.newsis.com/view/NISX20261216_0003911038",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014388345?sid=101",
+       "outlet": "newsis.com",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      },
+      {
+       "title": "\"코스피 PBR 0.85배 '역대급 저평가'…5~10% 더 빠지면 1997년 IMF 수준\"",
+       "desc": "김드보라 인턴 기자 = 달러 강세와 반도체 업황 둔화 우려로 국내 증시가 부진한 가운데 현재 주가가 기업의 순자산가치에 비해 크게 저평가돼 있다는 분석이 나왔다. 지난 15일 MBC 라디오 '손에…",
+       "url": "https://www.newsis.com/view/NISX20261216_0003911473",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014388340?sid=101",
+       "outlet": "newsis.com",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      },
+      {
+       "title": "美 국채 10년물과 2년물 금리 격차 16bp로 최근 2년새 최저…원화 약세 ...",
+       "desc": "이민혁 KB국민은행 이코노미스트는 \"경기침체를 단정할 단계는 아니지만 반도체 업황과 외국인 자금 흐름이 동시에 흔들리면 환율이 예상보다 빠르게 오를 수 있다\"며 \"단기 되돌림과는 별개로 환율의 상…",
+       "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094327",
+       "naverUrl": "",
+       "outlet": "jnilbo.com",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "배터리 업계",
+     "items": [
+      {
+       "title": "‘유럽산 우대’서 빠진 K배터리… 현지화 호재·공급망 숙제",
+       "desc": "유럽의회 상임위원회가 가결한 산업가속화법(IAA) 수정안에서 한국산 배터리가 ‘유럽산 우대’ 대상에서 제외되면서 국내 배터리 업계도 촉각을 곤두세우고 있다. 업계 안팎에서는 폴란드·헝가리 등 일찌…",
+       "url": "https://www.kmib.co.kr/article/20261216502463",
+       "naverUrl": "https://n.news.naver.com/mnews/article/005/0001891746?sid=101",
+       "outlet": "kmib.co.kr",
+       "publishedAt": "2026-12-17T00:15:00+09:00"
+      },
+      {
+       "title": "[취재일기] 촉박한 전기차 골든타임, 이젠 ‘간극’ 메울 시간",
+       "desc": "업계가 바라던 국내생산세액공제도 추진한다. 하지만 갈아탈지 결정하는 건 결국 소비자다. 전기차는... 최근 찾은 중국 광저우에서 3분이면 끝나는 배터리 교체 시설이나 자율주행 택시보다 더 인상 깊…",
+       "url": "https://www.joongang.co.kr/article/25488283",
+       "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573163?sid=110",
+       "outlet": "joongang.co.kr",
+       "publishedAt": "2026-12-17T00:12:00+09:00"
+      },
+      {
+       "title": "美 휴머노이드 로봇 생산 2035년 150만대 전망…로봇 부품업계 주목",
+       "desc": "반도체, 배터리 등 다양한 부품을 필요로 한다. 로봇 생산량이 증가할수록 관련 부품과 소프트웨어 수요도... 정밀한 손동작 구현과 관절 구동장치의 내구성, AI 학습 데이터 확보, 배터리 효율,…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97870",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "유통업계",
+     "items": [
+      {
+       "title": "“명품, 한국보다 100만원 저렴” 엔저에 日 러시",
+       "desc": "이영애 인천대 소비자학과 교수는 “환율은 유통업계가 자체적으로 통제할 수 없는 외생 변수인 만큼 거시경제적 흐름이 바뀌기 전까지는 이러한 소비 흐름이 지속될 수 있다”며 “백화점들은 환율 변동에도…",
+       "url": "https://www.donga.com/news/Economy/article/all/20261216/135213760/2",
+       "naverUrl": "https://n.news.naver.com/mnews/article/020/0003770340?sid=101",
+       "outlet": "donga.com",
+       "publishedAt": "2026-12-17T00:32:00+09:00"
+      },
+      {
+       "title": "이금기 요리대회, \"여경래가 이끈 20년, 신예가 잇는다\"",
+       "desc": "17일 국내 유통 업계에 따르면 글로벌 소스 브랜드 이금기가 주관하고 오뚜기가 협찬한 ‘제20회 이금기 요리대회’ 결승전이 지난 13일 부천대학교에서 열렸다. 올해는 20주년을 맞아 기존 대학부,…",
+       "url": "https://www.metroseoul.co.kr/article/20261216500609",
+       "naverUrl": "",
+       "outlet": "metroseoul.co.kr",
+       "publishedAt": "2026-12-17T00:12:00+09:00"
+      },
+      {
+       "title": "‘동남아 아마존’ 만든 41세 대표, 120개국 지마켓 연다",
+       "desc": "기업 인사이드 최근 유통업계에서도 핵심 화두는 단연 인공지능(AI) 에이전트다. 고객이 원하는 조건을 말하면 AI가 제품 추천부터 최저가 비교, 결제 직전 단계까지 대신 처리해주는 서비스를 제공하…",
+       "url": "https://www.joongang.co.kr/article/25488242",
+       "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573125?sid=101",
+       "outlet": "joongang.co.kr",
+       "publishedAt": "2026-12-17T00:01:00+09:00"
+      },
+      {
+       "title": "[직썰 2026 결산] 오너 등판·CEO 물갈이…유통가 생존 위한 대수술",
+       "desc": "유통업계 관계자는 \"내년에는 올해 단행한 인사와 조직 개편의 성과가 본격적으로 시험대에 오를 전망\"이라며 \"올해보다 경영 환경이 더욱 혹독할 것으로 예상되는 2027년에 새롭게 정비한 경영체제가…",
+       "url": "https://www.ziksir.com/news/articleView.html?idxno=157199",
+       "naverUrl": "",
+       "outlet": "ziksir.com",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "플랫폼 규제",
+     "items": [
+      {
+       "title": "美상의, 韓독과점 규제 강화에 반발…“시행령 개정안 철회해야”",
+       "desc": "경쟁을 제한하는 끼워팔기와 소비자 직거래 방해 행위 역시 규제 대상에 포함했다. 개정안이 시행되면 미국에 본사를 둔 쿠팡을 비롯해 국내외 대형 플랫폼 기업들도 영향을 받을 수 있다는 관측이 나온다.",
+       "url": "https://www.joongang.co.kr/article/25488306",
+       "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573181?sid=104",
+       "outlet": "joongang.co.kr",
+       "publishedAt": "2026-12-17T01:51:00+09:00"
+      },
+      {
+       "title": "미국 상공회의소, 한국 공정위 독과점 규제 강화안 철회 촉구...\"미국 기...",
+       "desc": "미국 재계를 대표하는 미국상공회의소가 독과점 사업자의 가격 남용 행위 등에 대한 규제를 강화하려는 한국... 이에 따라 미국에 본사를 둔 쿠팡을 비롯한 국내외 대형 플랫폼 기업들도 개정안의 영향을…",
+       "url": "https://www.ytn.co.kr/_ln/0104_202612170115414821",
+       "naverUrl": "https://n.news.naver.com/mnews/article/052/0002447904?sid=104",
+       "outlet": "ytn.co.kr",
+       "publishedAt": "2026-12-17T01:15:00+09:00"
+      },
+      {
+       "title": "코인베이스, 베이스에 블랙록 ETF 토큰 11종 올렸지만…ETF 주식 아닌 자...",
+       "desc": "코인베이스는 이 토큰이 아부다비 글로벌마켓(ADGM) 인가 법인을 통해 발행되며 기초 주식이 규제 대상... 코인베이스는 2022년부터 블랙록의 투자 플랫폼 알라딘 파트너였고 블랙록 암호화폐 ET…",
+       "url": "https://www.wikitree.co.kr/articles/1183899",
+       "naverUrl": "",
+       "outlet": "wikitree.co.kr",
+       "publishedAt": "2026-12-17T01:12:00+09:00"
+      },
+      {
+       "title": "미국 상의, 한국 독과점 규제 강화안 철회 촉구…“미국 기업 불균형 부...",
+       "desc": "﻿미국 재계를 대표하는 미국상공회의소가 독과점 사업자의 가격 남용행위 등에 대한 규제를 강화하려는... 이에 따라 미국에 본사를 둔 쿠팡을 비롯한 국내외 대형 플랫폼 기업들도 개정안의 영향을 받을…",
+       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740963&ref=A",
+       "naverUrl": "https://n.news.naver.com/mnews/article/056/0012314877?sid=104",
+       "outlet": "kbs.co.kr",
+       "publishedAt": "2026-12-17T00:56:00+09:00"
+      },
+      {
+       "title": "美상의, 韓독과점 규제 강화안 철회 촉구…\"美기업 불균형 부담\"",
+       "desc": "대한 규제를 강화하려는 한국 공정거래위원회의 움직임에 반발하며 관련 시행령 개정안의 철회를 촉구했다.... 이에 따라 미국에 본사를 둔 쿠팡을 비롯한 국내외 대형 플랫폼 기업들도 개정안의 영향을…",
+       "url": "https://www.yna.co.kr/view/AKR20261217000400071?input=1195m",
+       "naverUrl": "https://n.news.naver.com/mnews/article/001/0016503836?sid=104",
+       "outlet": "yna.co.kr",
+       "publishedAt": "2026-12-17T00:45:00+09:00"
+      },
+      {
+       "title": "[기업 인사이드] 22. 닥터오레고닌 최선은 대표",
+       "desc": "가는 플랫폼 소재로 키우겠다\"고 했다. ■\"강원이었기에 가능했다\" 실험실 기술을 공장으로 키우는 데는 지역 인프라가 버팀목이 됐다. 춘천바이오산업진흥원 GMP 시설에서 원료를 표준화하고 식약처 규…",
+       "url": "https://www.kado.net/news/articleView.html?idxno=2091974",
+       "naverUrl": "https://n.news.naver.com/mnews/article/654/0000217541?sid=102",
+       "outlet": "kado.net",
+       "publishedAt": "2026-12-17T00:05:00+09:00"
+      },
+      {
+       "title": "[직썰 2026 결산] 게임업계, PC·콘솔서 흥행 돌파구…AI로 사업영역 확...",
+       "desc": "이어지면서 플랫폼 다변화의 가능성을 확인했다. 기존 주력 사업에 대한 의존도를 낮추기 위한 사업구조... 연초 웹보드 게임 규제 완화를 시작으로 연말에는 업계가 지속적으로 요구해 온 게임 제작비…",
+       "url": "https://www.ziksir.com/news/articleView.html?idxno=157261",
+       "naverUrl": "",
+       "outlet": "ziksir.com",
+       "publishedAt": "2026-12-17T00:00:00+09:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-17T02:26:21+09:00",
+ "count": 38
+}
