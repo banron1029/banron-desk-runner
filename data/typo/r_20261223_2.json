@@ -1,0 +1,55 @@
+{
+ "id": "r_20261223_2",
+ "windowStart": "2026-12-23T10:00:00+09:00",
+ "windowEnd": "2026-12-23T12:00:00+09:00",
+ "collectedAt": "2026-12-23T12:06:04+09:00",
+ "articles": [],
+ "skipped": [
+  {
+   "idxno": 33424,
+   "reason": "범위 밖",
+   "publishedAt": "2026-11-25T08:00:00+09:00"
+  },
+  {
+   "idxno": 33439,
+   "reason": "범위 밖",
+   "publishedAt": "2026-11-26T16:05:00+09:00"
+  },
+  {
+   "idxno": 33450,
+   "reason": "범위 밖",
+   "publishedAt": "2026-11-27T14:26:16+09:00"
+  },
+  {
+   "idxno": 33466,
+   "reason": "범위 밖",
+   "publishedAt": "2026-12-03T08:00:00+09:00"
+  },
+  {
+   "idxno": 33473,
+   "reason": "범위 밖",
+   "publishedAt": "2026-12-03T14:00:00+09:00"
+  },
+  {
+   "idxno": 33592,
+   "reason": "앞 회차와 같음(수정 없음)"
+  },
+  {
+   "idxno": 33593,
+   "reason": "앞 회차와 같음(수정 없음)"
+  },
+  {
+   "idxno": 33600,
+   "reason": "앞 회차와 같음(수정 없음)"
+  },
+  {
+   "idxno": 33603,
+   "reason": "앞 회차와 같음(수정 없음)"
+  }
+ ],
+ "errors": [],
+ "blocked": false,
+ "listed": 9,
+ "requests": 11,
+ "naverCalls": 0
+}
