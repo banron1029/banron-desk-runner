@@ -1,0 +1,127 @@
+{
+ "date": "2027-01-02",
+ "groups": [
+  {
+   "category": "미디어",
+   "keywords": [
+    {
+     "keyword": "OTT 광고",
+     "items": [
+      {
+       "title": "\"압구정현대 100채 살 돈 벌었지만\"…심형래의 강남 부동산 잔혹사",
+       "desc": "이런 광고를 100편 넘게 촬영, 단순 계산으로도 광고료로만 80억원 이상을 벌어들인 것이다. 영화 출연료... 과거의 부침을 뒤로 한 심형래는 최근 2007년 개봉작 '디워'가 해외 온라인동영상…",
+       "url": "https://www.newsis.com/view/NISX20261230_0003928799",
+       "naverUrl": "",
+       "outlet": "newsis.com",
+       "publishedAt": "2027-01-02T00:00:00+09:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "경제·산업",
+   "keywords": [
+    {
+     "keyword": "실적 발표",
+     "items": [
+      {
+       "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린...",
+       "desc": "지난해 10월 3분기 실적 발표 당시 이미 집행했거나 확정한 35조원을 제외한 잔여 주주환원 재원은 55조~75조원이라고 밝혔다. 삼성전자는 이달 말 이사회에서 잔여 재원의 최종 규모와 집행 방안…",
+       "url": "https://www.theguru.co.kr/news/article.html?no=111704",
+       "naverUrl": "",
+       "outlet": "theguru.co.kr",
+       "publishedAt": "2027-01-02T00:02:00+09:00"
+      },
+      {
+       "title": "스페이스X, 연환산 매출 1조 달러 도전…스타링크·AI 인프라 성장 가속",
+       "desc": "그윈 샷웰 스페이스X 사장은 지난해 10월 실적 발표에서 약 1만2000대의 항공기에 스타링크 서비스를 제공하는 계약을 확보했다고 밝혔다. 이는 잠재 항공기 시장의 약 4분의 1에 해당하는 규모다…",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99583",
+       "naverUrl": "",
+       "outlet": "thefairnews.co.kr",
+       "publishedAt": "2027-01-02T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "반도체 업황",
+     "items": [
+      {
+       "title": "[경제 직썰] 수출 절반이 반도체…올해 성장률 전망 1.4%p 격차",
+       "desc": "지난해 11월(12월 집계 발표 전) 통관 기준 전체 수출의 절반을 넘긴 반도체(51.8%)가 외형을 떠받치고 있지만... 커질 업황 변동성을 주목한다. ◇엇갈린 금리·환율 경로…거시 변동성 확대…",
+       "url": "https://www.ziksir.com/news/articleView.html?idxno=159296",
+       "naverUrl": "",
+       "outlet": "ziksir.com",
+       "publishedAt": "2027-01-02T00:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "배터리 업계",
+     "items": [
+      {
+       "title": "中, 글로벌 배터리 탑재량 70%선 돌파…CATL 9년 연속 1위",
+       "desc": "중국 배터리 업계는 전기차 외에 에너지저장장치(ESS) 시장을 제2의 성장축으로 삼아 규모 경제를 키우는 한편, 나트륨이온·전고체 등 차세대 배터리 기술 확보와 해외 생산기지 확대에도 속도를 내고…",
+       "url": "https://www.theguru.co.kr/news/article.html?no=111785",
+       "naverUrl": "",
+       "outlet": "theguru.co.kr",
+       "publishedAt": "2027-01-02T00:02:00+09:00"
+      },
+      {
+       "title": "[주간사모펀드] MBK의 엇갈린 연말…김병주 불기소·고려아연 인수전 제...",
+       "desc": "투자은행(IB) 업계에 따르면 KLN과 매각주관사 씨티글로벌마켓증권은 맘스터치 본입찰을 올해 1월로... ◆ 4000억 회수 대신 재투자…IMM·스카이레이크, 배터리 투자 연장 스카이레이크에쿼티파…",
+       "url": "https://news.tf.co.kr/read/economy/2407209.htm",
+       "naverUrl": "https://n.news.naver.com/mnews/article/629/0000567297?sid=101",
+       "outlet": "tf.co.kr",
+       "publishedAt": "2027-01-02T00:01:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "유통업계",
+     "items": [
+      {
+       "title": "출점 경쟁서 점포 경쟁력으로…2027년 유통업계 '선택과 집중'",
+       "desc": "백화점, 핵심 거점 투자·대형마트, 식품·체류형 매장 확대 편의점, 특화점포 확대 통해 점포당 매출 제고 2027년에는 유통업계의 성장 전략이 외형 확대에서 점포별 경쟁력 강화로 전환되는 흐름이…",
+       "url": "https://news.tf.co.kr/read/economy/2407020.htm",
+       "naverUrl": "https://n.news.naver.com/mnews/article/629/0000567298?sid=101",
+       "outlet": "tf.co.kr",
+       "publishedAt": "2027-01-02T00:01:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "플랫폼 규제",
+     "items": [
+      {
+       "title": "캄보디아 사기 단지 중국인 남성, 구글 제미나이로 표적 찾고 챗GPT로 탈...",
+       "desc": "이번에는 공개 정보 수집과 특정 집단 공략이 개인정보 보호법과 플랫폼 지침을 지켜야 한다는 경고 문구가... 미국 FTC와 뉴욕주 검찰총장, 중국 인터넷 규제 당국도 단속에 나섰다. 그러나 AP는…",
+       "url": "https://www.wikitree.co.kr/articles/1188342",
+       "naverUrl": "",
+       "outlet": "wikitree.co.kr",
+       "publishedAt": "2027-01-02T00:08:00+09:00"
+      },
+      {
+       "title": "['27 도약] 집값 꺾였는데 전셋값은 뛴다…올해는 공급 체감할까",
+       "desc": "부동산 정보 플랫폼 직방은 금리와 대출 규제에 따른 자금조달 부담이 여전한 만큼 입지와 주변 시세 대비 분양가 경쟁력, 중도금·잔금 마련 여건 등에 따라 단지별 청약 성적은 엇갈릴 것으로 내다봤다…",
+       "url": "https://news.tf.co.kr/read/economy/2406143.htm",
+       "naverUrl": "https://n.news.naver.com/mnews/article/629/0000567299?sid=101",
+       "outlet": "tf.co.kr",
+       "publishedAt": "2027-01-02T00:01:00+09:00"
+      },
+      {
+       "title": "[경제 직썰] 수출 절반이 반도체…올해 성장률 전망 1.4%p 격차",
+       "desc": "글로벌 인공지능(AI) 투자 회수 속도와 미국·유럽연합(EU)의 통상·탄소 규제가 맞물리며 하반기 경기... 반면 명확한 수익 모델을 입증하지 못한 일부 소프트웨어 기업과 후발 플랫폼은 투자 회수…",
+       "url": "https://www.ziksir.com/news/articleView.html?idxno=159296",
+       "naverUrl": "",
+       "outlet": "ziksir.com",
+       "publishedAt": "2027-01-02T00:00:00+09:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2027-01-02T00:11:38+09:00",
+ "count": 10
+}
