@@ -1,0 +1,955 @@
+{
+ "date": "2027-01-01",
+ "groups": [
+  {
+   "category": "미디어",
+   "keywords": [
+    {
+     "keyword": "언론중재위원회",
+     "items": [
+      {
+       "title": "2027년 미디어산업 전망...주요 관전 포인트는?",
+       "desc": "현재 방미통위는 과천 정부청사, 방송미디어통신심의위원회는 목동 방송회관, 언론중재위원회와 코바코는 프레스센터에 입주해 있고 시청자미디어재단은 여의도에 위치하고 있다. 코바코의 경우, KBS와 MB…",
+       "url": "https://www.banronbodo.com/news/articleView.html?idxno=33632",
+       "naverUrl": "",
+       "outlet": "banronbodo.com",
+       "publishedAt": "2027-01-01T07:50:00+09:00"
+      },
+      {
+       "title": "신임 한국소비자원장 윤영미",
+       "desc": "윤영미(64) ‘소비자와함께’ 상임대표가 31일 한국소비자원 원장에 임명됐다고 공정거래위원회가 밝혔다.... 앞서 개인정보분쟁조정위, 언론중재위, 금융분쟁조정위, 의료분쟁조정중재원 등에서 조정·중…",
+       "url": "https://www.seoul.co.kr/news/peoples/2027/01/01/20270101023006?wlog_tag3=naver",
+       "naverUrl": "https://n.news.naver.com/mnews/article/081/0003714033?sid=102",
+       "outlet": "seoul.co.kr",
+       "publishedAt": "2027-01-01T05:06:00+09:00"
+      },
+      {
+       "title": "일본은 부활하고, 중국은 대만을 침공하지 않는다… 갈림길에 선 한국",
+       "desc": "지난해 1월 조사가 시작돼 9월 당적을 박탈당한 장유샤 중앙군사위원회 제1부주석과 류전리 연합참모부... 트럼프 대통령은 평화 협정을 중재해(2025년 8월 백악관 3자 정상회담) 그 구도를 끝냈…",
+       "url": "https://www.chosun.com/politics/diplomacy-defense/2027/01/01/7N4TRHSURZBWROIDH5QVQSG3ZU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/023/0004018707?sid=100",
+       "outlet": "chosun.com",
+       "publishedAt": "2027-01-01T03:01:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "반론보도",
+     "items": [
+      {
+       "title": "[전격시사] ‘여야 극한 대치’ 새해 달라지려면? (금태섭) “MZ 정치 관...",
+       "desc": "==================================================================== * 인터뷰 내용 인용 보도시 프로그램명 〈KBS 1라디오... 그래서 더…",
+       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753994&ref=A",
+       "naverUrl": "https://n.news.naver.com/mnews/article/056/0012324413?sid=100",
+       "outlet": "kbs.co.kr",
+       "publishedAt": "2027-01-01T11:05:00+09:00"
+      },
+      {
+       "title": "노영희 \"친청계 신년회 불참…이성윤, 단합해서 가기 어렵다 하더라\"[뉴...",
+       "desc": "인용보도할 때는 프로그램명 'CBS라디오 <박성태의 뉴스쇼>'를 정확히 밝혀주시기 바랍니다. 저작권은 CBS에... 이제 반론하는 데 조금 더 신경을 쓰고 이렇게 될 수가 있거든요. 근데 그런 것…",
+       "url": "https://www.nocutnews.co.kr/news/6630030?utm_source=naver&utm_medium=article&utm_campaign=20270101105851",
+       "naverUrl": "https://n.news.naver.com/mnews/article/079/0004225917?sid=100",
+       "outlet": "nocutnews.co.kr",
+       "publishedAt": "2027-01-01T10:59:00+09:00"
+      },
+      {
+       "title": "서정욱 \"주호영, 다음 공천 어려워 쿠데타…불출마해야 진정성\"[뉴스락...",
+       "desc": "인용보도할 때는 프로그램명 'CBS라디오 <박성태의 뉴스쇼>'를 정확히 밝혀주시기 바랍니다. 저작권은 CBS에... ◇ 박성태> 서정욱 변호사님 반론 기회 드리겠습니다. ◆ 서정욱> 반론할 가치가…",
+       "url": "https://www.nocutnews.co.kr/news/6630028?utm_source=naver&utm_medium=article&utm_campaign=20270101104350",
+       "naverUrl": "https://n.news.naver.com/mnews/article/079/0004225915?sid=100",
+       "outlet": "nocutnews.co.kr",
+       "publishedAt": "2027-01-01T10:44:00+09:00"
+      },
+      {
+       "title": "[단독] 한미약품 2세 임종훈, 직원 사적 동원 의혹...개인자산 관리까지...",
+       "desc": "이어 \"해당 사안에 대한 충분한 설명과 소명은 가능하나 최근 6개월여간 귀 매체의 보도 기조 등을 종합적으로 고려할 때 당사의 반론이 온전히 반영될 수 있을지 우려되는 바가 크다\"며 \"충실한 반론…",
+       "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=278491",
+       "naverUrl": "",
+       "outlet": "asiaa.co.kr",
+       "publishedAt": "2027-01-01T10:30:00+09:00"
+      },
+      {
+       "title": "'독주'와 '소신' 사이, 마이웨李의 그림자",
+       "desc": "정책의 당위성을 설명하고 비판적인 언론보도에 일일이 반박한다. 대통령이 사소한 국정 현안까지 직접... 이 대통령의 위기 역시 집권 초기 이례적으로 높았던 지지율 탓에 다소 과장됐다는 반론도 나온…",
+       "url": "https://www.sisajournal.com/news/articleView.html?idxno=399399",
+       "naverUrl": "https://n.news.naver.com/mnews/article/586/0000145470?sid=100",
+       "outlet": "sisajournal.com",
+       "publishedAt": "2027-01-01T08:00:00+09:00"
+      },
+      {
+       "title": "[미중 우주 경쟁] 美, 어린이 900만 명 ‘스페이스X 주주’… 中도 따라...",
+       "desc": "12월 31일(현지시각) 홍콩 사우스차이나모닝포스트(SCMP) 보도에 따르면, 지난 12월 21일 미국 내 900만 명이... 중국 금융계 ‘장기 자본·금융 문해력’ 기대 vs ‘제도 개혁 우선’…",
+       "url": "https://www.g-enews.com/view.php?ud=2026123116173892830c8c1c064d_1",
+       "naverUrl": "",
+       "outlet": "g-enews.com",
+       "publishedAt": "2027-01-01T05:46:00+09:00"
+      },
+      {
+       "title": "[분석] 경제제재서 직접 군사행동으로…美 쿠바 공습에 엇갈린 현지 시...",
+       "desc": "블룸버그 보도에 따르면, 미 국방부는 F-35 전투기가 작전에 투입됐으며 쿠바가 미국 본토에서 약 90마일... 중요하다\"고 반론을 제기했다. 미국 현지 씽크탱크 소속 연구원들도 언론을 통해 다양…",
+       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309943",
+       "naverUrl": "",
+       "outlet": "financialpost.co.kr",
+       "publishedAt": "2027-01-01T05:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "정정보도",
+     "items": [
+      {
+       "title": "미얀마 공연 마친 비, 소속사 뒤늦은 해명 \"순수 민간 문화 행사\"",
+       "desc": "이 회사는 지난해 12월 29일 <오마이뉴스>에 공식 항의 서한과 법인 등기부 자료 등을 보내 군부 지도자 일가와의 연계 의혹을 부인하고, 관련 보도에 대한 정정 요구와 함께 법적 대응 가능성을…",
+       "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299272&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+       "naverUrl": "https://n.news.naver.com/mnews/article/047/0002541359?sid=100",
+       "outlet": "ohmynews.com",
+       "publishedAt": "2027-01-01T11:52:00+09:00"
+      },
+      {
+       "title": "[이재명·추경호 충돌⓷]대통령·시장 SNS 설전하는 사이… 철길 옆 주민...",
+       "desc": "과거 보도에 따르면 대구시가 과거 시의회에 제시한 경부선 도심 구간 지하화... 대통령과 대구시장은 SNS에 글을 올리고 불과 몇 시간 만에 자신의 입장을 정정하거...",
+       "url": "http://www.breaknews.com/1266226",
+       "naverUrl": "",
+       "outlet": "breaknews.com",
+       "publishedAt": "2027-01-01T10:10:00+09:00"
+      },
+      {
+       "title": "태광산업, 2조원 투자계획 1년 뒤로 미뤄졌다…업종도 에너지 대신 헬스...",
+       "desc": "철회한다고 보도한 바 있다. 기존 공시에 포함됐던 사업구조 재편과 저융점섬유(LMF) 공장 시설 철거, 인력 재배치에 대한 자금 투입 계획 역시 이번 정정 과정에서 빠졌다. 다만 석유화학·섬유 부…",
+       "url": "https://www.greened.kr/news/articleView.html?idxno=359257",
+       "naverUrl": "",
+       "outlet": "greened.kr",
+       "publishedAt": "2027-01-01T08:59:00+09:00"
+      },
+      {
+       "title": "2027년 미디어산업 전망...주요 관전 포인트는?",
+       "desc": "■ 언중위법 정정보도 청구기간 확대, OTT 광고매출 공개 의무화 등 KBS가 보유한 방송설비 및 부동산 자산을 활용할 수 있도록 하는 '방송법 일부개정안'이 과방위에서 의결을 마쳤고 올해 본회의…",
+       "url": "https://www.banronbodo.com/news/articleView.html?idxno=33632",
+       "naverUrl": "",
+       "outlet": "banronbodo.com",
+       "publishedAt": "2027-01-01T07:50:00+09:00"
+      },
+      {
+       "title": "[이면+]'효성發 한국타이어 소문'은 요란했으나…노신사는 묵묵히 바벨...",
+       "desc": "억울함을 호소하는 열 장의 보도자료보다, 본인이 일군 회사에서 가족·직원들과 어우러져 건강한 노년을... 도 넘은 재계 괴담의 무게였다. 억측이 판치는 세상이라지만, 정정한 일상보다 완벽한 알리바…",
+       "url": "https://www.businessplus.kr/news/articleView.html?idxno=122434",
+       "naverUrl": "",
+       "outlet": "businessplus.kr",
+       "publishedAt": "2027-01-01T07:00:00+09:00"
+      },
+      {
+       "title": "홍진경 \"주식 -97% 기사, 이혼 기사만큼 났다\"…전재산 탕진설 입 열었다",
+       "desc": "방송인 홍진경이 주식 '-97%' 손실 보도와 관련해 전재산을 날렸다는 오해를 바로잡으며, 이혼 기사만큼이나... 홍진경은 축하 랩을 하던 중 조세호 아내의 이름을 '이수지'로 잘못 불러 조세호가…",
+       "url": "https://www.sportschosun.com/entertainment/2027-01-01/202701010100002590000015",
+       "naverUrl": "",
+       "outlet": "sportschosun.com",
+       "publishedAt": "2027-01-01T06:26:00+09:00"
+      },
+      {
+       "title": "[2027 영남일보 신춘문예] 단편소설 당선작 - 접수 가능한 문장",
+       "desc": "이영철 작 오전 아홉 시에 내가 고친 첫 문장에는 사람이 세 명 있었다.우리 셋이 봤는데, 횡단보도 앞에 차가... 그날 오후 정희의 정정 진술이 들어왔다. 그녀는 테이프를 사러 나간 동안 도윤이…",
+       "url": "https://www.yeongnam.com/web/view.php?key=20261231022389442",
+       "naverUrl": "",
+       "outlet": "yeongnam.com",
+       "publishedAt": "2027-01-01T06:02:00+09:00"
+      },
+      {
+       "title": "‘그알’에 나온 마크툽 사진, 얼굴을 가려도 명예훼손일까 [노종언 엔...",
+       "desc": "MBC 측은 결국 정정보도를 하고 위자료 2000만 원을 지급하라는 판결을 받았다. 반대로 YTN은 얼굴을 그대로 내보내고도 1, 2심에서 모두 이긴 사례가 있다. 흉기 난동 사건을 전하는 앵커…",
+       "url": "https://isplus.com/article/view/isp202612310049",
+       "naverUrl": "",
+       "outlet": "isplus.com",
+       "publishedAt": "2027-01-01T06:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "방송미디어통신위원회",
+     "items": [
+      {
+       "title": "윤석열 정부가 민영화한 YTN, 다시 공영의 품으로?",
+       "desc": "2026년 12월30일 방송미디어통신위원회(방미통위)는 와이티엔의 최대주주인 유진이엔티에 대한 ‘최다액 출자자 변경 승인’을 직권취소했다. 2024년 2월 방미통위의 전신인 방송통신위원회(방통위)…",
+       "url": "https://h21.hani.co.kr/arti/society/society_general/60392.html",
+       "naverUrl": "https://n.news.naver.com/mnews/article/036/0000054666?sid=102",
+       "outlet": "h21.hani.co.kr",
+       "publishedAt": "2027-01-01T11:46:00+09:00"
+      },
+      {
+       "title": "\"며느리의 AI 비서입니다. 곰국 잘 먹었대요\"…인간관계도 외주 주는 시...",
+       "desc": "방송미디어통신위원회와 정보통신정책연구원이 발표한 '2025년 지능정보사회 이용자 패널조사'에 따르면 생성형 AI를 이용해본 적이 있다는 응답자는 전체의 38.9%로, 2023년(12.3%)의 3배…",
+       "url": "https://weekly.chosun.com/news/articleView.html?idxno=61285",
+       "naverUrl": "https://n.news.naver.com/mnews/article/053/0000064305?sid=102",
+       "outlet": "weekly.chosun.com",
+       "publishedAt": "2027-01-01T11:32:00+09:00"
+      },
+      {
+       "title": "금융위·검찰 사이버보안 최하 등급…과기정통부 양호로 두 단계 상승",
+       "desc": "통일부, 문화체육관광부, 방송미디어통신위원회, 법무부는 '보통'에 머물렀다. (자료=국정원) (자료=국정원) 세 해 연속 '우수'를 받은 곳은 방사청과 농진청 두 곳이다. 통일부, 문화체육관광부,…",
+       "url": "https://zdnet.co.kr/view/?no=20270101103638",
+       "naverUrl": "https://n.news.naver.com/mnews/article/092/0002451571?sid=105",
+       "outlet": "zdnet.co.kr",
+       "publishedAt": "2027-01-01T10:37:00+09:00"
+      },
+      {
+       "title": "\"새해 인사도 AI가 보낸다\"…지금은 AI 비서 시대",
+       "desc": "방송미디어통신위원회와 정보통신정책연구원이 발표한 '2025년 지능정보사회 이용자 패널조사'에 따르면 생성형 AI 이용 경험이 있는 응답자는 전체의 38.9%로, 2023년(12.3%)의 3배를 웃…",
+       "url": "https://www.ngonews.kr/news/articleView.html?idxno=247731",
+       "naverUrl": "",
+       "outlet": "ngonews.kr",
+       "publishedAt": "2027-01-01T09:48:00+09:00"
+      },
+      {
+       "title": "방미통위, 2인 체제 의결했던 'YTN 최대주주' 자격 직권취소",
+       "desc": "방송미디어통신위원회(방미통위)가 유진이엔티의 YTN 최다액출자자 변경 승인을 직권 취소 했다. 이번 결정은 옛 방송통신위원회(현 방미통위)가 2024년 2월 7일 유진이엔티의 YTN 최다액 출자자…",
+       "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652655",
+       "naverUrl": "",
+       "outlet": "gnnews.co.kr",
+       "publishedAt": "2027-01-01T09:40:00+09:00"
+      },
+      {
+       "title": "\"어머니, AI 비서인데요\"…새해 인사·일상 소통까지 대신하는 AI",
+       "desc": "방송미디어통신위원회와 정보통신정책연구원이 발표한 '2025년 지능정보사회 이용자 패널조사'에 따르면 생성형 AI 이용 경험이 있는 응답자는 전체의 38.9%로, 2023년(12.3%)의 3배를 웃…",
+       "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102046",
+       "naverUrl": "",
+       "outlet": "jnilbo.com",
+       "publishedAt": "2027-01-01T09:23:00+09:00"
+      },
+      {
+       "title": "\"새해 인사도 AI가 보낸다\"…인간관계까지 대행하는 AI 비서 시대",
+       "desc": "방송미디어통신위원회와 정보통신정책연구원이 발표한 '2025년 지능정보사회 이용자 패널조사'에 따르면 생성형 AI 이용 경험이 있는 응답자는 전체의 38.9%로, 2023년(12.3%)의 3배를 웃…",
+       "url": "https://www.yna.co.kr/view/AKR20261231155700004?input=1195m",
+       "naverUrl": "https://n.news.naver.com/mnews/article/001/0016531113?sid=102",
+       "outlet": "yna.co.kr",
+       "publishedAt": "2027-01-01T09:00:00+09:00"
+      },
+      {
+       "title": "3199억 원 YTN 매각대금은 누가 책임지나…민영화 뒤집은 방미통위",
+       "desc": "방송미디어통신위원회가 유진이엔티의 YTN 최다액출자자 변경승인을 직권 취소하면서 YTN 민영화가 약 3년 만에 다시 원점으로 돌아갔다. 행정기관의 절차상 하자를 이유로 국가기관이 승인과 매각 이후…",
+       "url": "https://www.thepublic.kr/news/articleView.html?idxno=334131",
+       "naverUrl": "",
+       "outlet": "thepublic.kr",
+       "publishedAt": "2027-01-01T08:54:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "한국기자협회",
+     "items": [
+      {
+       "title": "[민경중의 CES 역사와 미래](5) CES를 바꾼 초대받지 않은 손님",
+       "desc": "2014년 미래창조과학부장관 표창 2004년 제24회 한국방송대상 앵커상 2018.02~2021.10 방송통신심의위원회 사무총장 2010~2012.12 한국기자협회 이달의 기자상 심사위원회 위원장…",
+       "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83576",
+       "naverUrl": "",
+       "outlet": "newsfc.co.kr",
+       "publishedAt": "2027-01-01T10:18:00+09:00"
+      },
+      {
+       "title": "[그린을 그린다] ‘미래 여는 녹색 에너지’ 농업의 자부심 되다…해외...",
+       "desc": "코펜하겐(덴마크)=김보경 기자 bright@nongmin.com *본 기사는 한국기자협회와 기후미디어허브의 ‘2026 기후·에너지 해법 및 탐사 보도’ 프로그램의 지원을 받아 작성했습니다.",
+       "url": "https://www.nongmin.com/article/20261229500587",
+       "naverUrl": "https://n.news.naver.com/mnews/article/662/0000111822?sid=101",
+       "outlet": "nongmin.com",
+       "publishedAt": "2027-01-01T05:02:00+09:00"
+      },
+      {
+       "title": "[그린을 그린다] ‘오염원’서 ‘재생에너지원’으로…축산분야 대전환...",
+       "desc": "가축분뇨 바이오매스 선순환 생태계를 조성하겠다”고 말했다. 박하늘 기자 sky@nongmin.com *본 기사는 한국기자협회와 기후미디어허브의 ‘2026 기후·에너지 해법 및 탐사 보도’ 프로그램…",
+       "url": "https://www.nongmin.com/article/20261229500550",
+       "naverUrl": "https://n.news.naver.com/mnews/article/662/0000111794?sid=101",
+       "outlet": "nongmin.com",
+       "publishedAt": "2027-01-01T05:01:00+09:00"
+      },
+      {
+       "title": "[그린을 그린다] 가축 분뇨로 바이오가스 생산…덴마크 ‘바이오가스 플...",
+       "desc": "홀스테브로(덴마크)·코펜하겐(덴마크)=김보경 기자 bright@nongmin.com *본 기사는 한국기자협회와 기후미디어허브의 ‘2026 기후·에너지 해법 및 탐사 보도’ 프로그램의 지원을 받아…",
+       "url": "https://www.nongmin.com/article/20261229500642",
+       "naverUrl": "https://n.news.naver.com/mnews/article/662/0000111780?sid=101",
+       "outlet": "nongmin.com",
+       "publishedAt": "2027-01-01T05:01:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "OTT 광고",
+     "items": [
+      {
+       "title": "\"정말 받고 싶었다\" 데뷔 30년 차 소지섭, 친정 SBS에서 첫 연기대상",
+       "desc": "특히 광고 시장의 핵심 지표인 2049 시청률에서 2020년부터 7년 연속 정상을 유지하며 젊은 시청층에서도... OTT를 지상파의 경쟁자로만 바라보지 않고 해외 유통 창구로 활용해 국내 시청률과…",
+       "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299252&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+       "naverUrl": "",
+       "outlet": "ohmynews.com",
+       "publishedAt": "2027-01-01T11:11:00+09:00"
+      },
+      {
+       "title": "“연기 잘해 놀랐다” 차승원이 먼저 알아봤다…‘입간판’ 찢은 김설현...",
+       "desc": "굿데이터코퍼레이션 펀덱스에 따르면 김설현은 지난해 12월 4주 차(21~27일) TV-OTT 드라마 출연자 화제성 1위(7.... 2012년 데뷔해 ‘짧은 치마’와 ‘심쿵해’로 사랑받았고, 201…",
+       "url": "https://biz.heraldcorp.com/article/10985830?ref=naver",
+       "naverUrl": "https://n.news.naver.com/mnews/article/016/0002744167?sid=103",
+       "outlet": "biz.heraldcorp.com",
+       "publishedAt": "2027-01-01T09:10:00+09:00"
+      },
+      {
+       "title": "더블유미디어 엔터테인먼트 윤철우 대표 \"2027년, AI가 다 골라줘도 마지...",
+       "desc": "유튜브를 TV로 보는 시청 방식이 자리 잡는 가운데, 넷플릭스와 티빙 등 온라인동영상서비스(OTT)에서는 실시간 스포츠 중계와 라이브 콘텐츠를 볼 수 있다. 광고에서도 AI를 활용한 간접광고(PP…",
+       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639979",
+       "naverUrl": "",
+       "outlet": "cbci.co.kr",
+       "publishedAt": "2027-01-01T09:00:00+09:00"
+      },
+      {
+       "title": "한한령 풀릴까… 홀드백·스크린쿼터·AI 저작권료도 촉각",
+       "desc": "특히 K팝 산업은 중국 내 대규모 공연이 재개될 경우 입장권 판매뿐 아니라 굿즈와 광고, 라이선싱 등... 영화계에서는 극장 개봉 이후 온라인동영상서비스(OTT) 공개까지 일정 기간을 두는 홀드백…",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=01905686648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+       "naverUrl": "https://n.news.naver.com/mnews/article/018/0006433639?sid=103",
+       "outlet": "edaily.co.kr",
+       "publishedAt": "2027-01-01T08:02:00+09:00"
+      },
+      {
+       "title": "2027년 미디어산업 전망...주요 관전 포인트는?",
+       "desc": "■ 언중위법 정정보도 청구기간 확대, OTT 광고매출 공개 의무화 등 KBS가 보유한 방송설비 및 부동산 자산을 활용할 수 있도록 하는 '방송법 일부개정안'이 과방위에서 의결을 마쳤고 올해 본회의…",
+       "url": "https://www.banronbodo.com/news/articleView.html?idxno=33632",
+       "naverUrl": "",
+       "outlet": "banronbodo.com",
+       "publishedAt": "2027-01-01T07:50:00+09:00"
+      },
+      {
+       "title": "초기 흥행 아쉬운 카카오 멤버십, 정식 출시 전 제휴처·혜택 확대 숙제",
+       "desc": "현재는 월 4900원을 내면 쇼핑 적립 외에도 넷플릭스 광고형 요금제, 스포티파이 무료 스트리밍, 쿠키 49개... 오픈서베이의 2026년 구독 서비스 트렌드 리포트에 따르면 쇼핑 멤버십은 동영상…",
+       "url": "https://www.newspim.com/news/view/20261231000419",
+       "naverUrl": "",
+       "outlet": "newspim.com",
+       "publishedAt": "2027-01-01T07:22:00+09:00"
+      },
+      {
+       "title": "이종석, 2027 팬미팅 투어 확정…‘재혼 황후’ 속 하인리 대사 ‘나의...",
+       "desc": "작품은 공개 첫 주 TV·OTT 통합 드라마 화제성 1위에 올랐다. 아주경제는 연말 방송 결산에서 서양풍 로맨스... 4주 연속 1위에 오른 스타는 옥외 전광판 광고에 실리고, 해당 스타의 팬들은…",
+       "url": "https://www.wikitree.co.kr/articles/1188186",
+       "naverUrl": "",
+       "outlet": "wikitree.co.kr",
+       "publishedAt": "2027-01-01T07:16:00+09:00"
+      },
+      {
+       "title": "티빙 프로야구 독점 5년 늘고 요금 동결 풀렸다, 최주희 불어난 중계권...",
+       "desc": "프로야구를 보려고 티빙에 가입한 이용자와 달리 드라마와 예능 등 다른 콘텐츠를 주로 소비하는 이용자에게는 구독료 인상이 다른 OTT로 옮겨가는 계기가 될 수 있기 때문이다. 광고사업 확대는 구독료…",
+       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455617",
+       "naverUrl": "",
+       "outlet": "businesspost.co.kr",
+       "publishedAt": "2027-01-01T06:02:00+09:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "마케팅",
+   "keywords": [
+    {
+     "keyword": "한국광고주협회",
+     "items": [
+      {
+       "title": "[PR브리핑] 2027 PR 트렌드 톱7 키워드",
+       "desc": "세계광고주연맹(WFA) 보고서에 따르면 이 지역 광고주들은 투입 시간이나 인력보다 정해진 결과물에 대가를... 국제커뮤니케이션측정평가협회(AMEC)는 AI 플랫폼이 브랜드를 찾는 경로를 좌우하면서…",
+       "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63949",
+       "naverUrl": "",
+       "outlet": "the-pr.co.kr",
+       "publishedAt": "2027-01-01T10:36:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "광고 캠페인",
+     "items": [
+      {
+       "title": "우리금융, 새해 광고 ‘우리는 해’ 공개…종합금융 시너지 정조준",
+       "desc": "우리금융그룹이 정미년 새해 첫날 브랜드 앰배서더 아이유와 함께한 신규 광고 캠페인 ‘우리는 해’를 공개했다. 단순한 새해 덕담을 넘어 은행·증권·보험·카드 등 전 계열사 역량을 하나로 묶는 종합금…",
+       "url": "https://www.globalepic.co.kr/view.php?ud=2027010111062092687cc35ccc5c_29",
+       "naverUrl": "",
+       "outlet": "globalepic.co.kr",
+       "publishedAt": "2027-01-01T11:10:00+09:00"
+      },
+      {
+       "title": "패션계가 사랑하는 여자의 나이가 달라졌습니다",
+       "desc": "이런 시기에 광고 캠페인과 런웨이에서 입가 주름과 눈가의 잔주름, 은빛 백발의 여성을 자주 마주하게 된 건 꽤 파격적인 일이다. 오랫동안 패션계에서 시대가 선망하는 외모가 몇 번이고 바뀌는 걸 지…",
+       "url": "https://www.elle.co.kr/article/1915470",
+       "naverUrl": "",
+       "outlet": "elle.co.kr",
+       "publishedAt": "2027-01-01T10:50:00+09:00"
+      },
+      {
+       "title": "[PR브리핑] 2027 PR 트렌드 톱7 키워드",
+       "desc": "세계광고주연맹(WFA) 보고서에 따르면 이 지역 광고주들은 투입 시간이나 인력보다 정해진 결과물에 대가를... '현대자동차'는 바다숲 보전 캠페인으로 지난해 10월 '서울디자인어워드 2026'에서…",
+       "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63949",
+       "naverUrl": "",
+       "outlet": "the-pr.co.kr",
+       "publishedAt": "2027-01-01T10:36:00+09:00"
+      },
+      {
+       "title": "우리금융, 새해 광고 ‘우리는 해’ 공개…종합금융그룹 시너지 강조",
+       "desc": "우리금융은 브랜드 앰배서더 아이유와 함께 신규 광고 캠페인 '우리는 해'를 공개했다고 1일 밝혔다. 이번 광고는 한 해를 의미하는 '해'와 행동을 뜻하는 '하다'의 '해'를 결합해 2027년을 '…",
+       "url": "http://www.joseilbo.com/news/news_read.php?uid=582972&class=51&grp=",
+       "naverUrl": "https://n.news.naver.com/mnews/article/123/0002397288?sid=101",
+       "outlet": "joseilbo.com",
+       "publishedAt": "2027-01-01T10:32:00+09:00"
+      },
+      {
+       "title": "우리금융, 아이유와 새해 광고 ‘우리는 해’ 공개",
+       "desc": "우리금융그룹은 2027년 정미년을 맞아 새해 첫 날 브랜드 앰배서더 아이유가 등장하는 신규 광고 캠페인 ‘우리는 해’를 공개했다고 1일 밝혔다. 광고는 “2027년은 어떤 해일까요?”라는 아이유의…",
+       "url": "https://www.ddaily.co.kr/page/view/2027010110192836078",
+       "naverUrl": "https://n.news.naver.com/mnews/article/138/0002253950?sid=101",
+       "outlet": "ddaily.co.kr",
+       "publishedAt": "2027-01-01T10:20:00+09:00"
+      },
+      {
+       "title": "우리금융-아이유, 2027 새해 인사 영상 공개 \"우리는 해\"",
+       "desc": "신규 광고 캠페인을 공개했다. 새 캠페인에는 모두의 새로운 시작과 도전에 대한 응원 메시지가 담겼다. 우리금융은 1일 오전 신년맞이 광고 영상을 공개했다. 브랜드 앰버서더 아이유는 영상 첫머리에…",
+       "url": "https://www.news2day.co.kr/article/20270101500018",
+       "naverUrl": "",
+       "outlet": "news2day.co.kr",
+       "publishedAt": "2027-01-01T10:16:00+09:00"
+      },
+      {
+       "title": "우리금융, 아이유와 새해 광고 ‘우리는 해’ 공개",
+       "desc": "우리금융그룹이 브랜드 앰배서더 아이유와 함께 2027년 새해 광고 캠페인 '우리는 해'를 공개했다. 새해를 맞아 고객과 임직원에게 희망과 응원의 메시지를 전하고 종합금융그룹으로서 고객 중심 금융을…",
+       "url": "https://www.ekn.kr/web/view.php?key=20270101023020196",
+       "naverUrl": "",
+       "outlet": "ekn.kr",
+       "publishedAt": "2027-01-01T10:10:00+09:00"
+      },
+      {
+       "title": "2027년도 1월1일 신문 1면 광고는 삼성, 마지막면은 현대자동차",
+       "desc": "다만 매년 같은 광고를 일간지와 경제지에 게재해온 것과는 달리 이번에는 특정 신문과는 공동 캠페인을 통해 사회공헌 활동을 하는 것을 알렸다. 공동 캠페인을 하지 않은 신문들에는 하늘을 배경으로 하…",
+       "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339495",
+       "naverUrl": "https://n.news.naver.com/mnews/article/006/0000139546?sid=102",
+       "outlet": "mediatoday.co.kr",
+       "publishedAt": "2027-01-01T10:06:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "브랜드 마케팅",
+     "items": [
+      {
+       "title": "마케팅 전문가 강원식 대표, 월드인플루언서협회 이사로 활약",
+       "desc": "SNS를 활용한 브랜드 홍보와 콘텐츠 마케팅은 물론, 다양한 사업 분야에서 얻은 경험을 바탕으로 인플루언서들에게 실질적인 도움을 줄 수 있다는 점에서 주목된다. 현재 강 대표는 기존 마케팅 사업…",
+       "url": "https://www.thepublic.kr/news/articleView.html?idxno=334176",
+       "naverUrl": "",
+       "outlet": "thepublic.kr",
+       "publishedAt": "2027-01-01T11:36:00+09:00"
+      },
+      {
+       "title": "[신년기획 / K뷰티·패션 성장 전략①] 세계로 뻗는 K뷰티·패션···외형...",
+       "desc": "해외 소비자에게 브랜드를 알리기 위한 마케팅 투자와 현지 유통망 관리 비용도 부담이다. 중국 시장 역시 변수로 꼽힌다. 국내 브랜드의 현지 입지가 과거보다 축소된 가운데 중저가 제품은 현지 브랜드…",
+       "url": "https://www.seoulfn.com/news/articleView.html?idxno=647222",
+       "naverUrl": "",
+       "outlet": "seoulfn.com",
+       "publishedAt": "2027-01-01T10:00:00+09:00"
+      },
+      {
+       "title": "충북대 선정기업, 2026년 매출 95억 원…설립 첫해보다 16배 성장",
+       "desc": "시장 흐름을 살펴 브랜드를 찾고 마케팅을 통해 판매를 돕는다. 판매·재고 관리에는 AI 기술을 도입해 유통 효율을 높이고 있다. 충북대 창업중심대학 사업의 지원으로 선보인 @PICK은 피부 진단부…",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798252",
+       "naverUrl": "",
+       "outlet": "gukjenews.com",
+       "publishedAt": "2027-01-01T09:42:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "디지털 광고 시장",
+     "items": [
+      {
+       "title": "2027년 미디어산업 전망...주요 관전 포인트는?",
+       "desc": "광고시장도 변화가 계속된다. 딜로이트는 전체 디지털광고의 20% 이상을 에이전틱 AI가 자율적으로 캠페인을 기획하고 집행하게 될 것으로 내다봤다. 또 PwC는 미국에서 스트리밍 구독 해지율이 높아…",
+       "url": "https://www.banronbodo.com/news/articleView.html?idxno=33632",
+       "naverUrl": "",
+       "outlet": "banronbodo.com",
+       "publishedAt": "2027-01-01T07:50:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "유통업계 마케팅",
+     "items": [
+      {
+       "title": "정기세일·반값 한우·양띠 한정판…백화점·마트·편의점 새해 마케팅...",
+       "desc": "유통업계가 2027년 정미년(丁未年) 새해를 맞아 고객 유치 경쟁에 돌입했다. 백화점들이 일제히 정기세일에... 유통기업들의 신년 마케팅 경쟁은 설 명절이 있는 다음달까지 이어질 전망이다. 단기…",
+       "url": "https://www.ekn.kr/web/view.php?key=20261231026199951",
+       "naverUrl": "",
+       "outlet": "ekn.kr",
+       "publishedAt": "2027-01-01T11:00:00+09:00"
+      },
+      {
+       "title": "취향 좇는 팔로어가 고객...인플루언서와 손 잡은 유통업계",
+       "desc": "제휴 마케팅, 공동구매, 모바일 라이브 방송 등을 지원하고 있다. 인플루언서가 꾸준히 쌓아온 팔로어층을 잠재 고객으로 확보할 수 있다는 게 유통업계 입장에선 장점이다. 한 유통업계 관계자는 “소비…",
+       "url": "https://www.hani.co.kr/arti/economy/consumer/1294629.html",
+       "naverUrl": "https://n.news.naver.com/mnews/article/028/0002839526?sid=101",
+       "outlet": "hani.co.kr",
+       "publishedAt": "2027-01-01T10:12:00+09:00"
+      },
+      {
+       "title": "[신년특집] \"알아서 주문해줘\"…유통가, AI 상품 추천 넘어 '제로클릭 쇼...",
+       "desc": "지난해 하반기 국내 유통업계는 소비자가 외부 AI 에이전트를 통해 원하는 상품을 탐색하는 '에이전틱... 이종우 남서울대 유통마케팅학과 교수는 \"AI 커머스가 유통 판도를 크게 흔들 수 있는 계기…",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892628",
+       "naverUrl": "",
+       "outlet": "getnews.co.kr",
+       "publishedAt": "2027-01-01T08:00:00+09:00"
+      },
+      {
+       "title": "새해 첫 장바구니 잡아라···백화점·대형마트, 신년 할인 경쟁",
+       "desc": "유통업계가 2027년 새해를 맞아 대규모 할인 행사에 나선다. 백화점은 겨울 아우터 등 패션 상품을 중심으로... 최지영 롯데마트 전략마케팅부문장은 \"올해는 고객의 다양한 식생활 고민과 생활 수요…",
+       "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426158",
+       "naverUrl": "",
+       "outlet": "sisajournal-e.com",
+       "publishedAt": "2027-01-01T07:06:00+09:00"
+      },
+      {
+       "title": "‘붉은 양의 해’ 맞은 유통가…주목할 양띠 경영인은",
+       "desc": "▲ 2027년 정미년(丁未年)을 맞은 유통업계 양띠 경영인들. 왼쪽부터 이명희 신세계그룹 총괄회장, 신동빈... 빙그레는 2020년 해태아이스크림을 인수한 이후 공동 마케팅과 물류센터·영업소 통합…",
+       "url": "https://www.socialvalue.kr/news/view/1065574180745949",
+       "naverUrl": "",
+       "outlet": "socialvalue.kr",
+       "publishedAt": "2027-01-01T07:06:00+09:00"
+      },
+      {
+       "title": "\"올해는 꼭 살 뺀다\"…유통업계, 새해 '결심 소비' 공략",
+       "desc": "유통업계가 새해를 앞두고 건강관리와 다이어트, 외모 개선 등 신년 목표를 실천하기 위해 지갑을 여는 이른바 '결심 소비' 수요 잡기에 나섰다. 연말 유통가의 마케팅이 선물과 모임 등 타인을 위한…",
+       "url": "https://www.newsis.com/view/NISX20261231_0003931474",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014418695?sid=101",
+       "outlet": "newsis.com",
+       "publishedAt": "2027-01-01T07:00:00+09:00"
+      },
+      {
+       "title": "양털 케이크부터 양키링까지 “해피 뉴 이어양”…유통가 휩쓴 양 신년...",
+       "desc": "2027년 정미년 ‘붉은 양의 해’를 맞아 유통업계가 양을 앞세운 신년 마케팅으로 새해 소비 수요를 공략한다. 양 특유의 복슬복슬하고 포근한 이미지를 디저트와 캐릭터 상품에 녹여내거나 양을 활용한…",
+       "url": "https://www.sedaily.com/article/20133158?ref=naver",
+       "naverUrl": "https://n.news.naver.com/mnews/article/011/0004698613?sid=101",
+       "outlet": "sedaily.com",
+       "publishedAt": "2027-01-01T06:46:00+09:00"
+      },
+      {
+       "title": "'붉은 양의 해' 떠올랐다…새해 시즌 음료·디저트 맛볼까",
+       "desc": "2027년 정미년(丁未年) '붉은 양의 해'가 밝으면서 식품·외식·유통업계가 신년 시즌 한정판 제품을 선보였다.... '양·양' 언어유희 활용 마케팅 등장…가성비 간편식·주류 에디션 선보여 고물가…",
+       "url": "https://view.asiae.co.kr/article/2026123109582721642",
+       "naverUrl": "https://n.news.naver.com/mnews/article/277/0005863254?sid=103",
+       "outlet": "view.asiae.co.kr",
+       "publishedAt": "2027-01-01T06:31:00+09:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "경제·산업",
+   "keywords": [
+    {
+     "keyword": "실적 발표",
+     "items": [
+      {
+       "title": "달바글로벌, 첫 지속가능경영보고서 발간…“전 제품 100% 비건·FSC 인증...",
+       "desc": "국내 뷰티 상장사 중 유일하게 분기 실적발표 컨퍼런스콜을 국문·영문으로 각각 열어 스크립트 전문을 공개하고 주주우대몰도 운영한다. 2025년 주주환원률은 41%를 기록했다. 향후 3년간 연결 당기…",
+       "url": "https://www.mydaily.co.kr/page/view/2027010111023777653",
+       "naverUrl": "https://n.news.naver.com/mnews/article/117/0004137707?sid=103",
+       "outlet": "mydaily.co.kr",
+       "publishedAt": "2027-01-01T11:08:00+09:00"
+      },
+      {
+       "title": "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극",
+       "desc": "2026년 연간 확정 판매 실적 발표(2027년 1월 초 예정)를 앞두고 두 회사의 격차가 1년 만에 약 22만 5000대 좁혀진 만큼(전망치 기준), 수익성과 거시경제 방어력을 냉정하게 짚어봐야…",
+       "url": "https://www.g-enews.com/view.php?ud=2027010110520180572bd56fbc3c_1",
+       "naverUrl": "",
+       "outlet": "g-enews.com",
+       "publishedAt": "2027-01-01T11:06:00+09:00"
+      },
+      {
+       "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·...",
+       "desc": "8일 예정된 삼성전자 4분기 잠정실적 발표도 반도체 업종의 투자심리를 좌우할 주요 일정이다. 11일에는 JP모건 헬스케어 콘퍼런스를 앞두고 바이오 업종에 대한 관심이 높아질 수 있다. CES에서…",
+       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+       "naverUrl": "",
+       "outlet": "moneystorm.kr",
+       "publishedAt": "2027-01-01T10:53:00+09:00"
+      },
+      {
+       "title": "“HBM 가격 2배 뛴다”..엔비디아, 독주 흔들리나(?)",
+       "desc": "삼성전자는 최근 실적 발표에서 내년 HBM 공급 물량이 이미 완판됐다고 밝혔다. SK하이닉스도 장기 공급 계약과 고객사 협의 물량을 고려하면 2029년까지 D램과 HBM 공급 물량이 사실상 대부분…",
+       "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63596",
+       "naverUrl": "",
+       "outlet": "dailycar.co.kr",
+       "publishedAt": "2027-01-01T10:46:00+09:00"
+      },
+      {
+       "title": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다",
+       "desc": "마이크론은 지난달 공개한 2027회계연도 1분기 실적 발표 자료에서 올해 공급할 HBM의 판매 물량과 가격을 모두 확정했다고 밝혔다. 올해 초에는 HBM4 출하량이 메모리 용량 기준으로 HBM3E…",
+       "url": "https://thetracker.co.kr/View.aspx?No=4382145",
+       "naverUrl": "",
+       "outlet": "thetracker.co.kr",
+       "publishedAt": "2027-01-01T10:34:00+09:00"
+      },
+      {
+       "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
+       "desc": "삼성전자는 지난해 3분기 실적 발표 당시 연간 시설투자 규모를 84조4000억원으로 제시했다. 이 중 반도체 사업을 담당하는 디바이스솔루션(DS) 부문에만 76조8000억원을 투자하기로 했다. 지…",
+       "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
+       "naverUrl": "",
+       "outlet": "m-i.kr",
+       "publishedAt": "2027-01-01T10:00:00+09:00"
+      },
+      {
+       "title": "13년 만에 年50만대 유력한 한국GM…새해 '소형 SUV'로 북미 시장 수요 ...",
+       "desc": "GM은 지난해 3월에도 제품과 공장 설비 업그레이드를 위한 약 8800억원(6억달러) 규모의 추가 투자 계획을 발표했다. 실적을 견인한 주역은 한국GM이 기획, 디자인, 엔지니어링, 생산 전 과정…",
+       "url": "https://www.newsis.com/view/NISX20261202_0003893070",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014419080?sid=101",
+       "outlet": "newsis.com",
+       "publishedAt": "2027-01-01T10:00:00+09:00"
+      },
+      {
+       "title": "빅테크들 AI 투자 2배로 늘린다",
+       "desc": "실제로 아마존의 앤디 재시 최고경영자(CEO)는 2026년 3분기 실적 발표 당시 AI 가속기를 약 14초마다 설치하고 있으며, 증설하는 용량을 고객들이 거의 설치 속도만큼 빠르게 소비하고 있다고…",
+       "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368295",
+       "naverUrl": "",
+       "outlet": "smedaily.co.kr",
+       "publishedAt": "2027-01-01T10:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "반도체 업황",
+     "items": [
+      {
+       "title": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\"",
+       "desc": "임 회장도 \"AI 최종 수요, 투자 수익성, 자금 조달 및 전력 공급 여건 등이 향후 반도체 업황과 국내 경제 성장세를 좌우할 것\"이라고 전망했다. 진옥동 신한금융지주 회장을 비롯, 함영주 하나금…",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892678",
+       "naverUrl": "",
+       "outlet": "getnews.co.kr",
+       "publishedAt": "2027-01-01T11:24:00+09:00"
+      },
+      {
+       "title": "[2026 청와대 10대 뉴스] ‘권한’ 정면돌파·공공기관 이전…지지율은...",
+       "desc": "그러나 하반기 AI 투자 수익성 논란과 반도체 업황 정점 우려, 금리·수급 충격이 겹치면서 11월 23일 장중 4586.80까지 밀려 고점 대비 절반 수준으로 떨어졌다. 연말 소폭 반등해 12월…",
+       "url": "https://www.asiatime.co.kr/article/20261231500282",
+       "naverUrl": "",
+       "outlet": "asiatime.co.kr",
+       "publishedAt": "2027-01-01T11:18:00+09:00"
+      },
+      {
+       "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+       "desc": "정부는 2027년 경제정책방향에서 반도체 업황이 올해에도 견조할 것으로 전망했다. 가격 조정이 있더라도 생산·수출물량이 견조해 실질 국내총생산(GDP)에 미치는 영향은 제한적으로 봤다. 하지만 정…",
+       "url": "https://www.yna.co.kr/view/AKR20270101032500003?input=1195m",
+       "naverUrl": "https://n.news.naver.com/mnews/article/001/0016531406?sid=101",
+       "outlet": "yna.co.kr",
+       "publishedAt": "2027-01-01T11:14:00+09:00"
+      },
+      {
+       "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·...",
+       "desc": "◇반도체 슈퍼사이클 지속 여부…전력 인프라로 수혜 확산 국내 증시에서는 삼성전자와 SK하이닉스를 중심으로 한 반도체 업황이 여전히 핵심 변수다. AI 서버와 고성능 메모리 수요가 이어지는 가운데…",
+       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+       "naverUrl": "",
+       "outlet": "moneystorm.kr",
+       "publishedAt": "2027-01-01T10:53:00+09:00"
+      },
+      {
+       "title": "반도체 호황에 지방세수 늘자…이천·용인·평택 보통교부세 못 받는다",
+       "desc": "반도체 업황 호조로 기업 실적이 개선되면서 삼성전자와 SK하이닉스 사업장이 있는 경기 이천·용인·평택시가 올해 정부로부터 보통교부세를 받지 못하게 됐다. 반도체 호황이 지방세수 증가로 이어지면서.…",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=02082806648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+       "naverUrl": "https://n.news.naver.com/mnews/article/018/0006433684?sid=100",
+       "outlet": "edaily.co.kr",
+       "publishedAt": "2027-01-01T10:29:00+09:00"
+      },
+      {
+       "title": "'달러' 11년 만의 최고 랠리...원화 이례적 역주행",
+       "desc": "등이 환율 하단을 지지할 것이라는 분석이 우세하다. 반면 반도체 업황 호조에 따른 경상수지 흑자 기조와 국내 성장률의 상대적 우위가 이어질 경우 2분기 이후 완만한 하락 흐름이 재개될 것이라는 관…",
+       "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70620",
+       "naverUrl": "",
+       "outlet": "newsroad.co.kr",
+       "publishedAt": "2027-01-01T10:10:00+09:00"
+      },
+      {
+       "title": "'반도체 낙수효과' 제한적…올해 동남권 성장률 2.7% 전망",
+       "desc": "다만 수도권에 비해 반도체 호황에 따른 낙수효과가 제한적인 만큼 전국 경제성장률(4.1%)에는 크게 못 미칠... 전방산업의 업황 개선이 긍정적으로 작용할 것으로 분석됐다. 글로벌 수요가 예상보다…",
+       "url": "https://www.asiatime.co.kr/article/20261229500381",
+       "naverUrl": "",
+       "outlet": "asiatime.co.kr",
+       "publishedAt": "2027-01-01T10:02:00+09:00"
+      },
+      {
+       "title": "압구정 현대·은마·잠주5 재건축 눈길",
+       "desc": "반도체 업황 호조에 따른 성과급과 고임금, 사내대출 등을 통해 확보한 구매력이 경기 남부 아파트값을 떠받칠 수 있다는 관측이다. 반도체벨트 대표 대장주로는 화성 동탄역롯데캐슬이 꼽힌다. GTX-A…",
+       "url": "https://www.mk.co.kr/article/12242073",
+       "naverUrl": "https://n.news.naver.com/mnews/article/024/0000110744?sid=101",
+       "outlet": "mk.co.kr",
+       "publishedAt": "2027-01-01T10:01:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "배터리 업계",
+     "items": [
+      {
+       "title": "정기선 HD현대 회장, 신년사서 '시장·AI·안전' 강조…미래 경쟁력 확보...",
+       "desc": "이를 위해 피지컬 AI와 부유식 데이터센터(FDC), 자율운항, 전기추진, 배터리팩, 해상풍력 등 미래사업을... 업계에서는 중국 조선업계의 추격과 글로벌 산업구조 변화가 맞물리는 가운데, HD현…",
+       "url": "https://www.thepublic.kr/news/articleView.html?idxno=334018",
+       "naverUrl": "",
+       "outlet": "thepublic.kr",
+       "publishedAt": "2027-01-01T11:42:00+09:00"
+      },
+      {
+       "title": "헝가리, 환경법 위반 시 6개월 허가 제한…삼성SDI 등 증설 절차 압박",
+       "desc": "헝가리 정부가 배터리 공장의 환경법 위반 제재 수단에 최소 6개월간 건축·설치 허가 발급 제한을... 업계에서는 설비 투자금 회수 기간이 길어지고 매출 인식이 늦어지는 상황을 경계한다. 유럽 완성…",
+       "url": "https://www.g-enews.com/view.php?ud=2027010111184571182bd56fbc3c_1",
+       "naverUrl": "",
+       "outlet": "g-enews.com",
+       "publishedAt": "2027-01-01T11:26:00+09:00"
+      },
+      {
+       "title": "[60년, 길을 내다]① 현대차, 라인업 재편…신차 사이클로 판매 반등 시...",
+       "desc": "2023년 2세대 모델 출시 이후 약 4년 만에 3세대 모델로 진화하는 것으로, 업계에서는 올해 상반기 출시될... EREV는 전기모터가 바퀴를 구동하고 엔진은 발전기를 돌려 배터리에 전력을 공급…",
+       "url": "https://www.asiatime.co.kr/article/20261231500328",
+       "naverUrl": "",
+       "outlet": "asiatime.co.kr",
+       "publishedAt": "2027-01-01T11:14:00+09:00"
+      },
+      {
+       "title": "[신년사] 신규환 대한기계설비건설협회 플랜트설비공사협의회",
+       "desc": "데이터센터, 배터리·전기차 등 첨단·고도화 플랜트 건설 프로젝트가 본격화되고 있습니다. 초정밀·고난도 시공 역량을 축적해 온 우리 플랜트설비공사업계의 기술력이 그 어느 때보다 빛을 발할 시기가 오…",
+       "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53545",
+       "naverUrl": "",
+       "outlet": "kmecnews.co.kr",
+       "publishedAt": "2027-01-01T11:06:00+09:00"
+      },
+      {
+       "title": "美 장벽에 中 추격…수출로 달려온 K-자동차, 성장 공식 바뀐다",
+       "desc": "국내 자동차 업계가 현지 생산에 가장 속도를 내는 곳은 최대 수출 시장인 미국이다. 한미 자유무역협정... 소형 전기차는 판매 가격이 낮고 제조 원가에서 배터리가 차지하는 비중이 커 수익을 내려면…",
+       "url": "https://www.ekn.kr/web/view.php?key=20261229026538673",
+       "naverUrl": "",
+       "outlet": "ekn.kr",
+       "publishedAt": "2027-01-01T11:00:00+09:00"
+      },
+      {
+       "title": "\"변압기 안에 중국산 없죠?\" 미국 안보 규제에 전력기기 3사 '복잡한 속...",
+       "desc": "인버터, 배터리 에너지저장장치(BESS), 산업용 제어시스템 등 핵심 전력설비를 아우른다. 규칙안은 미... 국내 전력기기 업계는 향후 최종 규정 확정 과정에서 실질적인 규제 강도와 예외 범위가…",
+       "url": "https://bizhankook.com/articles/us-grid-security-rules-k-power-gear.html",
+       "naverUrl": "",
+       "outlet": "bizhankook.com",
+       "publishedAt": "2027-01-01T10:58:00+09:00"
+      },
+      {
+       "title": "전기차 보조금 대전환…가성비 경쟁 본격화",
+       "desc": "배터리 원가 절감과 생산 효율화, 중저가 모델 확보가 더욱 중요해지고 있다. 정부 지원에 의존하지 않고 내연기관차와 경쟁할 수 있는 가격 경쟁력을 확보하느냐가 글로벌 전기차 시장의 성장과 완성차…",
+       "url": "http://www.4th.kr/news/articleView.html?idxno=2125359",
+       "naverUrl": "",
+       "outlet": "4th.kr",
+       "publishedAt": "2027-01-01T10:40:00+09:00"
+      },
+      {
+       "title": "오픈AI, 첫 AI 전용 기기 개발에 신중론…2027년 공개 여부 주목",
+       "desc": "정보기술 업계의 관심이 집중되고 있다. 생성형 인공지능 서비스를 중심으로 성장해 온 오픈AI가... 개인정보 보호와 제조원가, 배터리 효율, 인공지능 서비스 운영에 필요한 연산 비용 역시 상용화…",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=856714",
+       "naverUrl": "",
+       "outlet": "jemin.com",
+       "publishedAt": "2027-01-01T10:38:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "유통업계",
+     "items": [
+      {
+       "title": "유통업계, 연말연시 기부 행렬…취약계층에 온기 전한다 [K-ESG] -금-",
+       "desc": "유통업계가 취약계층을 위한 나눔 활동에 나서고 있다. 성금 기탁부터 먹거리·생필품 지원, 임직원 봉사활동까지 각 기업의 사업 특성과 역량을 살린 사회공헌 활동을 통해 지역사회와 상생을 이어가고 있…",
+       "url": "https://www.newspost.kr/news/articleView.html?idxno=229013",
+       "naverUrl": "",
+       "outlet": "newspost.kr",
+       "publishedAt": "2027-01-01T11:52:00+09:00"
+      },
+      {
+       "title": "hy 전자서명 시스템 해킹…임직원·프레시 매니저 약 24,000명 개인정보...",
+       "desc": "최근 국내 식품·유통업계에서는 고객상담 시스템과 협력사 관리 포털, 그룹웨어 등 다양한 업무시스템을 대상으로 한 개인정보 침해사고가 잇따르고 있다. 동원F&B, 매일유업, 오뚜기, 오뚜기라면, 팔…",
+       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210648",
+       "naverUrl": "",
+       "outlet": "dailysecu.com",
+       "publishedAt": "2027-01-01T11:44:00+09:00"
+      },
+      {
+       "title": "외국인 잡은 백화점, 이커머스에 밀린 대형마트…성장 격차 뚜렷",
+       "desc": "올해 국내 오프라인 유통업계의 희비가 엇갈렸다. 백화점은 외국인 관광객 증가와 명품 소비 확대에 힘입어 성장세를 이어간 반면, 대형마트는 주력 상품인 식품마저 이커머스에 시장을 내주면서 고전을 면…",
+       "url": "https://www.thepublic.kr/news/articleView.html?idxno=333983",
+       "naverUrl": "",
+       "outlet": "thepublic.kr",
+       "publishedAt": "2027-01-01T11:40:00+09:00"
+      },
+      {
+       "title": "정기세일·반값 한우·양띠 한정판…백화점·마트·편의점 새해 마케팅...",
+       "desc": "유통업계가 2027년 정미년(丁未年) 새해를 맞아 고객 유치 경쟁에 돌입했다. 백화점들이 일제히 정기세일에 나서고 대형마트는 한우·계란 등 주요 먹거리 가격을 대폭 낮춘다. 편의점과 이커머스 업체…",
+       "url": "https://www.ekn.kr/web/view.php?key=20261231026199951",
+       "naverUrl": "",
+       "outlet": "ekn.kr",
+       "publishedAt": "2027-01-01T11:00:00+09:00"
+      },
+      {
+       "title": "연차 이틀에 9일 쉰다…올해 직장인 '황금연휴' 언제?",
+       "desc": "정부의 임시공휴일 지정 여부도 여행·유통업계의 변수다. 기존 연휴와 주말 사이에 평일을 임시공휴일로 지정할 경우 별도의 연차 사용 없이도 장기간 휴가가 가능해져 여행과 외식, 쇼핑 등 소비 수요가…",
+       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900469",
+       "naverUrl": "",
+       "outlet": "hansbiz.co.kr",
+       "publishedAt": "2027-01-01T10:30:00+09:00"
+      },
+      {
+       "title": "韓 생존키트 470%↑…현금 인출 쇄도, 뱅크런 부른 공포 뭐길래",
+       "desc": "유통업계에 따르면 지난해 하반기(7월 1일~12월 27일) 네이버쇼핑에서 생존가방과 재난키트 등 관련 상품의 거래액은 상반기 대비 470% 급증했다. 11번가에서도 같은 기간 ‘생존가방’을 포함한…",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=02079526648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+       "naverUrl": "https://n.news.naver.com/mnews/article/018/0006433683?sid=105",
+       "outlet": "edaily.co.kr",
+       "publishedAt": "2027-01-01T10:24:00+09:00"
+      },
+      {
+       "title": "[2027 유통 전망] 검색창 떠나는 소비자…AI가 바꾸는 쇼핑 공식",
+       "desc": "올해는 AI 쇼핑이 실제 거래 확대와 수익 창출로 이어질 수 있을지가 유통업계의 주요 경쟁 요소로 떠오르고 있다. 1일 유통업계에 따르면 생성형 AI를 통한 온라인 쇼핑몰 방문과 상품 구매가 빠르…",
+       "url": "https://thetracker.co.kr/View.aspx?No=4382015",
+       "naverUrl": "",
+       "outlet": "thetracker.co.kr",
+       "publishedAt": "2027-01-01T10:19:00+09:00"
+      },
+      {
+       "title": "취향 좇는 팔로어가 고객...인플루언서와 손 잡은 유통업계",
+       "desc": "인플루언서가 꾸준히 쌓아온 팔로어층을 잠재 고객으로 확보할 수 있다는 게 유통업계 입장에선 장점이다. 한 유통업계 관계자는 “소비자들이 쇼핑몰을 직접 찾지 않아도 평소 즐겨 보는 콘텐츠에서 자연스…",
+       "url": "https://www.hani.co.kr/arti/economy/consumer/1294629.html",
+       "naverUrl": "https://n.news.naver.com/mnews/article/028/0002839526?sid=101",
+       "outlet": "hani.co.kr",
+       "publishedAt": "2027-01-01T10:12:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "플랫폼 규제",
+     "items": [
+      {
+       "title": "[신년사] 이병래 손보협회장, 새해 4대 과제 제시...\"내실·혁신·신뢰 바...",
+       "desc": "보험사의 해외 진출 확대를 위한 규제 개선과 정책 지원도 추진한다. 경영환경 변화에 대응하기 위한 리스크... 상품설계부터 인수심사, 보상까지 AI 활용 범위를 확대하고 AI 기반 소비자보호 플랫…",
+       "url": "https://www.thepublic.kr/news/articleView.html?idxno=334023",
+       "naverUrl": "",
+       "outlet": "thepublic.kr",
+       "publishedAt": "2027-01-01T11:42:00+09:00"
+      },
+      {
+       "title": "그리스, EU 첫 'SNS 만 15세 미만 금지' 전격 시행…어기면 매출 최대 6%...",
+       "desc": "부모가 동의하더라도 예외는 인정되지 않으며, 위반에 따른 제재는 아동이나 부모가 아니라 플랫폼... EU 집행위원회는 회원국 규제가 제각각이 되는 것을 막기 위해 지난해 9월 15세 기준의 'EU…",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=856724",
+       "naverUrl": "",
+       "outlet": "jemin.com",
+       "publishedAt": "2027-01-01T11:36:00+09:00"
+      },
+      {
+       "title": "최현덕 남양주시장, 2027년 'AI 경제 대전환의 원년' 선언…100만 자족도...",
+       "desc": "아울러 디지털 시민주권 플랫폼과 24시간 민원상담·접수, 맞춤형 복지혜택 안내가 가능한 AI 행정서비스... 규제 특례와 맞춤형 지원의 길을 열어 미래 신산업의 투자 기반을 다지겠습니다. 기업 유…",
+       "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34388",
+       "naverUrl": "",
+       "outlet": "fieldnews.kr",
+       "publishedAt": "2027-01-01T11:36:00+09:00"
+      },
+      {
+       "title": "서태원 가평군수 \"군민 체감 변화에 역량 집중\"…신년사 발표",
+       "desc": "최근 개소한 청년 정착지원 플랫폼 '청년다온'의 운영을 내실화하고, 지역 맞춤형 일자리와 청년 1인 가구... 인구감소지역에는 5년 만에 다시 지정됐으며, 전국 단위 규제합리화 우수사례 경진대회에…",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798526",
+       "naverUrl": "",
+       "outlet": "gukjenews.com",
+       "publishedAt": "2027-01-01T11:32:00+09:00"
+      },
+      {
+       "title": "'불륜 의혹' 젠슨황, 세계 부호 톱10 탈락…이재용 韓 유일 100위권",
+       "desc": "중국 수출규제 강화와 경영진을 둘러싼 불확실성이 겹치면서 4분기에만 주가가 40.9% 급락했다. 주가... 아시아 최고 부자는 숏폼 플랫폼 틱톡의 모회사 바이트댄스 창업자 장이밍으로 순자산 108…",
+       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900467",
+       "naverUrl": "",
+       "outlet": "hansbiz.co.kr",
+       "publishedAt": "2027-01-01T11:30:00+09:00"
+      },
+      {
+       "title": "2027년 바뀌는 보험제도 살펴보니, 소비자 편의↑ [뉴스Q]",
+       "desc": "보험금 청구 편의부터 판매수수료 지급 체계, 보험사 자본 규제까지 보험 서비스 전반에 걸쳐 제도 개선이... 1분기 중 실손의료보험 청구 전산화 플랫폼 실손24에 미청구 보험금 찾기 서비스가 도입…",
+       "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501577",
+       "naverUrl": "",
+       "outlet": "newsq.co.kr",
+       "publishedAt": "2027-01-01T11:18:00+09:00"
+      },
+      {
+       "title": "[신년사] 강성희 한국냉동공조산업협회 회장",
+       "desc": "탄소중립형 히트펌프 개발·실증 플랫폼 구축과 냉매 규제 대응 저온 콜드체인 기술개발 등 핵심 국책과제를 내실 있게 수행하는 한편, AI 데이터센터 냉각 솔루션과 콜드체인 보안성 강화 등 미래 유망…",
+       "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53540",
+       "naverUrl": "",
+       "outlet": "kmecnews.co.kr",
+       "publishedAt": "2027-01-01T11:06:00+09:00"
+      },
+      {
+       "title": "서태원 가평군수 \"군정의 출발점은 군민의 뜻\"[신년사]",
+       "desc": "전국 단위 규제합리화 우수사례 경진대회에서 대상인 국무총리상을 수상하고, 국민권익위원회 공공기관... 먼저, 청년들이 가평에서 꿈을 키울 수 있도록 최근 문을 연 청년 정착지원 플랫폼‘청년다온’의…",
+       "url": "https://www.newsis.com/view/NISX20270101_0003932223",
+       "naverUrl": "https://n.news.naver.com/mnews/article/003/0014419211?sid=102",
+       "outlet": "newsis.com",
+       "publishedAt": "2027-01-01T10:56:00+09:00"
+      }
+     ]
+    },
+    {
+     "keyword": "공정거래위원회 제재",
+     "items": [
+      {
+       "title": "[신년사] 공정위, 독과점·담합 뿌리 뽑는다…법·제도 정비·디지털 경...",
+       "desc": "공정거래위원회가 독과점과 담합 등 시장의 불공정 거래 관행을 근절하기 위한 법·제도 정비에 올해도... 대해서도 제재를 단행했다. 특히 국고채 입찰 담합에는 공정위 역사상 최대 규모의 과징금을 부…",
+       "url": "https://www.mediapen.com/news/view/1148404",
+       "naverUrl": "",
+       "outlet": "mediapen.com",
+       "publishedAt": "2027-01-01T09:46:00+09:00"
+      },
+      {
+       "title": "주병기 “과징금 상한을 선진국 수준으로”…조사 불응 제재도 강화[신...",
+       "desc": "주병기 공정거래위원장이 새해 과징금 상한을 선진국 수준으로 높이고 조사 불응에 대한 제재를... 주병기 공정거래위원장 (사진=공정거래위원회) 주 위원장은 1일 신년사를 통해 올해 공정위의 4대 정…",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=01961446648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+       "naverUrl": "https://n.news.naver.com/mnews/article/018/0006433651?sid=101",
+       "outlet": "edaily.co.kr",
+       "publishedAt": "2027-01-01T09:02:00+09:00"
+      },
+      {
+       "title": "주병기 “노동에 충분한 대가 지급해야”...새해 담합·재벌 넘어 노동...",
+       "desc": "공정거래위원회가 올해 식품·에너지 등 민생 밀접 분야의 담합과 독과점 감시를 강화하고 노동시장까지... 대기업집단의 부당내부거래와 총수일가 사익편취를 엄정 제재하는 한편 과징금 상한 상향과 전속고…",
+       "url": "https://www.sedaily.com/article/20133207?ref=naver",
+       "naverUrl": "https://n.news.naver.com/mnews/article/011/0004698648?sid=101",
+       "outlet": "sedaily.com",
+       "publishedAt": "2027-01-01T09:01:00+09:00"
+      },
+      {
+       "title": "[신년사] 주병기 \"과징금 상한 상향·전속고발제 개편 추진\"",
+       "desc": "금융위원회-공정거래위원회-국세청-금융감독원 MOU 체결식에서 인사말을 하고 있다. [사진=뉴스핌DB] 그는... 대한 제재 강화도 예고했다. 그는 \"경제분석국 신설로 한층 강화된 경제분석 역량을…",
+       "url": "https://www.newspim.com/news/view/20261231000818",
+       "naverUrl": "",
+       "outlet": "newspim.com",
+       "publishedAt": "2027-01-01T09:00:00+09:00"
+      },
+      {
+       "title": "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대",
+       "desc": "같은 달 공정거래위원회는 국고채 입찰 담합으로 하나은행에 254억6200만원의 과징금을 부과했습니다. 두 건을 합치면 1179억3700만원입니다. 올해 금감원 제재는 8건으로 은행권에서 가장 많았…",
+       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089580",
+       "naverUrl": "",
+       "outlet": "newsclaim.co.kr",
+       "publishedAt": "2027-01-01T08:10:00+09:00"
+      },
+      {
+       "title": "[취재수첩]-숙박 취소 2배 배상, 강제력은 없다?",
+       "desc": "이에 공정거래위원회가 정당한 이유없이 계약을 해지하면 숙박요금의 2배를 배상하도록 하는... 과징금 부과나 법적 제재 규정이 필요하다는 의견과 함께 바가지 숙박을 막을 수 있는 근본적인 대책 역시…",
+       "url": "https://news.knn.co.kr/news/article/196570",
+       "naverUrl": "",
+       "outlet": "knn.co.kr",
+       "publishedAt": "2027-01-01T07:48:00+09:00"
+      },
+      {
+       "title": "우판권에 엇갈린 제네릭 시장 진입, 특허 회피하고도 10.6개월 지연",
+       "desc": "경우 제재할 근거가 없어 제도 운영에 어려움이 있다고 설명했다. 2023년 8월에는 약사법 개정을 통해... 위반으로 공정거래위원회의 의결 또는 법원의 판결을 받은 경우에도 보고 의무가 있다. 해…",
+       "url": "http://www.newsmp.com/news/articleView.html?idxno=260288",
+       "naverUrl": "",
+       "outlet": "newsmp.com",
+       "publishedAt": "2027-01-01T06:04:00+09:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2027-01-01T11:56:11+09:00",
+ "count": 106
+}
